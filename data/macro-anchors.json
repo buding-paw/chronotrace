@@ -1,0 +1,406 @@
+{
+  "startYear": -2070,
+  "endYear": 1949,
+  "twoBigQuestions": [
+    {
+      "id": "q-unity-vs-fragmentation",
+      "title": {
+        "zh": "为什么中国分了总能再合，欧洲在罗马之后再也没合上？",
+        "en": "Why did China repeatedly re-unify while Europe stayed fragmented after Rome?"
+      },
+      "forkPoint": {
+        "zh": "核心分叉点：476 年西罗马灭亡 vs 589 年隋统一",
+        "en": "Key Fork: 476 CE Fall of Western Rome vs. 589 CE Sui Reunification"
+      },
+      "debate": {
+        "zh": "地理碎片化 + 双重合法性（教权/王权）增加了欧洲统一成本；但沙伊德尔《逃离罗马》指出，正因长期分裂与竞争才逼出制度与技术创新。",
+        "en": "Fragmented geography and dual legitimacy (Papacy/Crown) raised unification costs in Europe—yet Walter Scheidel argues this very fragmentation drove competitive innovation."
+      }
+    },
+    {
+      "id": "q-great-divergence",
+      "title": {
+        "zh": "为什么 1800 年前后西欧突然甩开所有人（大分流）？",
+        "en": "Why did Western Europe break out around 1800 (The Great Divergence)?"
+      },
+      "forkPoint": {
+        "zh": "撞击点：1760–1840 工业革命 → 1840 鸦片战争",
+        "en": "Collision Point: 1760–1840 Industrial Revolution → 1840 Opium War"
+      },
+      "debate": {
+        "zh": "彭慕兰强调英国易开采煤矿与美洲殖民地提供“生态红利”；另有学者认为欧洲制度与科学分化早在中世纪晚期已开始。",
+        "en": "Kenneth Pomeranz emphasizes accessible British coal and New World windfalls; other historians trace institutional and scientific divergence centuries earlier."
+      }
+    }
+  ],
+  "chinaEras": [
+    {
+      "id": "era-xia-shang-zhou",
+      "name": { "zh": "夏商西周", "en": "Xia · Shang · W. Zhou" },
+      "startYear": -2070,
+      "endYear": -770,
+      "unified": false,
+      "sliceId": "pre-qin-to-han",
+      "note": {
+        "zh": "分封宗法体系成型；前 841 年共和元年起有连续确切纪年。",
+        "en": "Feudal lineage order takes shape; continuous reliable chronology starts 841 BCE."
+      }
+    },
+    {
+      "id": "era-spring-warring",
+      "name": { "zh": "春秋战国（大分裂）", "en": "Spring & Autumn / Warring States" },
+      "startYear": -770,
+      "endYear": -221,
+      "unified": false,
+      "sliceId": "pre-qin-to-han",
+      "note": {
+        "zh": "约 550 年列国竞争，分封崩解，郡县制与法家官僚机器诞生。",
+        "en": "~550 years of interstate competition; feudalism collapses into bureaucratic prefectures."
+      }
+    },
+    {
+      "id": "era-qin-han",
+      "name": { "zh": "秦汉大一统", "en": "Qin & Han Empire" },
+      "startYear": -221,
+      "endYear": 220,
+      "unified": true,
+      "sliceId": "pre-qin-to-han",
+      "note": {
+        "zh": "第一次大统一：郡县、推恩令、察举、外戚与宦官交替失控。",
+        "en": "First grand unification: commanderies, imperial ideology, and court-eunuch cycles."
+      }
+    },
+    {
+      "id": "era-wei-jin",
+      "name": { "zh": "三国两晋南北朝（大分裂）", "en": "Three Kingdoms – N/S Dynasties" },
+      "startYear": 220,
+      "endYear": 589,
+      "unified": false,
+      "sliceId": "wei-jin-to-tang",
+      "note": {
+        "zh": "约 370 年分裂：门阀政治、九品中正与大规模北方民族融合。",
+        "en": "~370 years of fragmentation: aristocratic clans and deep northern ethnic fusion."
+      }
+    },
+    {
+      "id": "era-sui-tang",
+      "name": { "zh": "隋唐大一统", "en": "Sui & Tang Empire" },
+      "startYear": 589,
+      "endYear": 907,
+      "unified": true,
+      "sliceId": "wei-jin-to-tang",
+      "note": {
+        "zh": "第二次大统一：三省六部、科举、均田府兵；755 安史之乱后藩镇割据 150 年。",
+        "en": "Second grand unification: civil exams & Three Departments; An Lushan (755) triggers 150 years of warlordism."
+      }
+    },
+    {
+      "id": "era-five-dynasties-song",
+      "name": { "zh": "五代十国 → 宋辽夏金并立", "en": "Five Dynasties → Song / Liao / Jin" },
+      "startYear": 907,
+      "endYear": 1279,
+      "unified": false,
+      "sliceId": "five-dynasties-early-song",
+      "note": {
+        "zh": "约 370 年多政权并立。当前 SLICE-01 聚焦 907–1005 制度转向窗口。",
+        "en": "~370 years of multipolar balance. Live SLICE-01 zooms into the 907–1005 regime architecture shift."
+      }
+    },
+    {
+      "id": "era-yuan-ming-qing",
+      "name": { "zh": "元明清大一统", "en": "Yuan · Ming · Qing" },
+      "startYear": 1279,
+      "endYear": 1912,
+      "unified": true,
+      "sliceId": "yuan-ming-qing",
+      "note": {
+        "zh": "第三次大统一与帝制成熟晚期；1840 后遭遇工业列强代差冲击。",
+        "en": "Third grand unification and late imperial maturity; collides with industrial powers in 1840."
+      }
+    },
+    {
+      "id": "era-roc",
+      "name": { "zh": "中华民国", "en": "Republic of China" },
+      "startYear": 1912,
+      "endYear": 1949,
+      "unified": false,
+      "sliceId": "modern-transition",
+      "note": {
+        "zh": "帝制终结，主权国家与现代动员体系在 37 年动荡中艰难重建。",
+        "en": "End of monarchy; 37 turbulent years forging modern state capacity and sovereignty."
+      }
+    }
+  ],
+  "worldEras": [
+    {
+      "id": "w-classical",
+      "name": { "zh": "希腊城邦与轴心时代", "en": "Greek Poleis & Axial Age" },
+      "startYear": -800,
+      "endYear": -27,
+      "region": { "zh": "地中海", "en": "Mediterranean" },
+      "note": {
+        "zh": "城邦政治、雅典民主、亚历山大东征、罗马共和扩张。",
+        "en": "City-states, Athenian democracy, Hellenistic expansion, and Roman Republic."
+      }
+    },
+    {
+      "id": "w-roman-empire",
+      "name": { "zh": "罗马帝国", "en": "Roman Empire" },
+      "startYear": -27,
+      "endYear": 476,
+      "region": { "zh": "环地中海", "en": "Mediterranean" },
+      "note": {
+        "zh": "与汉朝人口体量相当（约 5000–6000 万），西罗马亡后欧洲再未政治统一。",
+        "en": "Comparable population to Han China (~50–60M); Europe never politically reunifies after 476."
+      }
+    },
+    {
+      "id": "w-medieval",
+      "name": { "zh": "中世纪欧洲与伊斯兰黄金时代", "en": "Medieval Europe & Islamic Golden Age" },
+      "startYear": 476,
+      "endYear": 1492,
+      "region": { "zh": "欧亚西翼", "en": "Western Eurasia" },
+      "note": {
+        "zh": "教皇与王权双中心；伊斯兰帝国连接欧亚；蒙古帝国在 13 世纪打通欧亚大陆。",
+        "en": "Dual authority (Papacy vs. Crown); Islamic scholarship thrives; Mongols connect Eurasia in the 13th c."
+      }
+    },
+    {
+      "id": "w-early-modern",
+      "name": { "zh": "大航海、宗教改革与工业革命", "en": "Age of Discovery & Industrialization" },
+      "startYear": 1492,
+      "endYear": 1949,
+      "region": { "zh": "全球化", "en": "Global" },
+      "note": {
+        "zh": "地理大发现、民族国家与工业能源跃迁打破前现代人口—土地天花板。",
+        "en": "Oceanic trade, nation-states, and fossil-fuel industrialization shatter the Malthusian ceiling."
+      }
+    }
+  ],
+  "chinaAnchors": [
+    {
+      "year": -770,
+      "title": { "zh": "平王东迁，东周开始", "en": "Eastern Zhou Begins" },
+      "significance": { "zh": "周天子权威解体，进入春秋战国列国竞争。", "en": "Royal authority fades; multistate competition begins." },
+      "questionTags": ["ming", "di"]
+    },
+    {
+      "year": -221,
+      "title": { "zh": "秦统一中国", "en": "Qin Unification" },
+      "significance": { "zh": "郡县制取代分封，大一统帝制模板诞生。", "en": "Commandery bureaucracy replaces feudalism; imperial template born." },
+      "questionTags": ["di", "ming", "bing"]
+    },
+    {
+      "year": -202,
+      "title": { "zh": "西汉建立", "en": "Western Han Founded" },
+      "significance": { "zh": "郡国并行到推恩令，确立儒表法里长期架构。", "en": "Stabilizes imperial bureaucracy via Confucian statecraft." },
+      "questionTags": ["di", "ren"]
+    },
+    {
+      "year": 220,
+      "title": { "zh": "东汉亡，三国开始", "en": "Fall of Han · Three Kingdoms" },
+      "significance": { "zh": "开启约 370 年大分裂与门阀时代。", "en": "Begins ~370 years of division and aristocratic politics." },
+      "questionTags": ["di", "bing", "qian"]
+    },
+    {
+      "year": 589,
+      "title": { "zh": "隋灭陈，南北再统一", "en": "Sui Reunification" },
+      "significance": { "zh": "关键分叉：中国重新大一统，同期西欧永久分裂。", "en": "Crucial divergence: China reunifies while Western Europe stays split." },
+      "questionTags": ["di", "ren"]
+    },
+    {
+      "year": 618,
+      "title": { "zh": "唐朝建立", "en": "Tang Dynasty Founded" },
+      "significance": { "zh": "三省六部、科举与均田府兵制进入盛期。", "en": "Three Departments, exams, and equal-field militia reach peak form." },
+      "questionTags": ["di", "ren", "qian"]
+    },
+    {
+      "year": 755,
+      "title": { "zh": "安史之乱", "en": "An Lushan Rebellion" },
+      "significance": { "zh": "均田崩→府兵崩→节度使坐大，直接埋下五代 150 年乱局。", "en": "Classic Fiscal→Military→Local death chain spawns 150 years of warlords." },
+      "questionTags": ["qian", "bing", "di"],
+      "sliceId": "five-dynasties-early-song"
+    },
+    {
+      "year": 907,
+      "title": { "zh": "朱温篡唐，五代开始", "en": "Fall of Tang · Five Dynasties" },
+      "significance": { "zh": "藩镇割据终极形态：53 年中原换 5 朝 8 姓 14 帝。", "en": "Terminal warlordism: 5 dynasties and 14 emperors in 53 years." },
+      "questionTags": ["bing", "ming", "chuan"],
+      "sliceId": "five-dynasties-early-song"
+    },
+    {
+      "year": 960,
+      "title": { "zh": "陈桥兵变，北宋建立", "en": "Northern Song Founded" },
+      "significance": { "zh": "赵匡胤彻底重构军政分权：防内成功，御外失衡。", "en": "Zhao Kuangyin re-architects civil-military isolation: coup-proof yet militarily fragile." },
+      "questionTags": ["bing", "di", "ren", "wai"],
+      "sliceId": "five-dynasties-early-song"
+    },
+    {
+      "year": 1127,
+      "title": { "zh": "靖康之变，南宋开始", "en": "Jingkang Incident · Southern Song" },
+      "significance": { "zh": "北宋联金灭辽反遭灭顶，经济重心南移完成。", "en": "Alliance with Jin backfires; center of economic gravity permanently shifts south." },
+      "questionTags": ["wai", "bing"]
+    },
+    {
+      "year": 1279,
+      "title": { "zh": "崖山海战，宋亡元统", "en": "Battle of Yamen · Yuan Unification" },
+      "significance": { "zh": "蒙古完成第三次大统一，行省制奠定后世省域原型。", "en": "Mongols unify China and introduce the provincial (Xingsheng) prototype." },
+      "questionTags": ["wai", "di"]
+    },
+    {
+      "year": 1368,
+      "title": { "zh": "明朝建立", "en": "Ming Dynasty Founded" },
+      "significance": { "zh": "朱元璋废丞相形成单点瓶颈，催生内阁与宦官代偿。", "en": "Abolishing the chancellor creates an imperial bottleneck compensated by eunuchs & Grand Secretariat." },
+      "questionTags": ["di", "chuan"]
+    },
+    {
+      "year": 1644,
+      "title": { "zh": "明亡，清军入关", "en": "Fall of Ming · Qing Enters China" },
+      "significance": { "zh": "财政崩溃叠加内乱外患；清通过军机处与秘密立储优化中枢。", "en": "Fiscal collapse meets rebellion & Manchu invasion; Qing refines succession & frontier empire." },
+      "questionTags": ["qian", "wai", "chuan"]
+    },
+    {
+      "year": 1840,
+      "title": { "zh": "鸦片战争", "en": "First Opium War" },
+      "significance": { "zh": "农业帝国首次正面撞上工业列强代差。", "en": "Agrarian empire collides head-on with industrial-age military & economic asymmetry." },
+      "questionTags": ["wai", "qian"]
+    },
+    {
+      "year": 1912,
+      "title": { "zh": "民国建立，帝制终结", "en": "Republic of China · End of Monarchy" },
+      "significance": { "zh": "2133 年帝制合法性彻底失效，转向主权与人民合法性。", "en": "2,133 years of dynastic legitimacy ends; nation-state sovereignty replaces Mandate of Heaven." },
+      "questionTags": ["ming", "chuan"]
+    },
+    {
+      "year": 1949,
+      "title": { "zh": "现代国家整合完成", "en": "1949 State Consolidation" },
+      "significance": { "zh": "结束近代 37 年分裂，基层国家能力全面穿透。", "en": "Ends 37 years of republican fragmentation with deep grassroots state capacity." },
+      "questionTags": ["di", "bing", "ming"]
+    }
+  ],
+  "worldAnchors": [
+    {
+      "year": -776,
+      "title": { "zh": "第一届奥运会（希腊城邦）", "en": "First Olympic Games (Greek Poleis)" },
+      "chinaParallel": { "zh": "前 770 平王东迁", "en": "770 BCE Eastern Zhou" },
+      "significance": { "zh": "碎片化地理孕育自治城邦文化。", "en": "Fragmented terrain fosters autonomous city-state politics." },
+      "questionTags": ["di", "ming"]
+    },
+    {
+      "year": -500,
+      "title": { "zh": "轴心时代（苏格拉底 / 佛陀 / 孔子）", "en": "Axial Age (Socrates · Buddha · Confucius)" },
+      "chinaParallel": { "zh": "春秋末期", "en": "Late Spring & Autumn" },
+      "significance": { "zh": "欧亚主要文明几乎同步奠定思想底座。", "en": "Foundational philosophical traditions crystallize across Eurasia." },
+      "questionTags": ["ming", "ren"]
+    },
+    {
+      "year": -27,
+      "title": { "zh": "罗马帝国建立", "en": "Roman Empire Begins (Augustus)" },
+      "chinaParallel": { "zh": "西汉末（人口均约 5000–6000 万）", "en": "Late Western Han (~59M pop)" },
+      "significance": { "zh": "欧亚东西两端出现人口与体量相仿的超级帝国。", "en": "Twin continental empires of comparable scale anchor opposite ends of Eurasia." },
+      "questionTags": ["di", "bing", "qian"]
+    },
+    {
+      "year": 476,
+      "title": { "zh": "西罗马帝国灭亡", "en": "Fall of Western Roman Empire" },
+      "chinaParallel": { "zh": "南北朝（113 年后隋统一）", "en": "Northern & Southern Dynasties" },
+      "significance": { "zh": "欧洲永久告别单一帝国架构，走向多国与教权王权分立。", "en": "Europe exits imperial unity permanently into polycentric kingdoms & church power." },
+      "questionTags": ["di", "ming", "wai"]
+    },
+    {
+      "year": 632,
+      "title": { "zh": "伊斯兰兴起与扩张", "en": "Rise of the Islamic Caliphates" },
+      "chinaParallel": { "zh": "唐初贞观时期", "en": "Early Tang (Taizong)" },
+      "significance": { "zh": "百年内横跨西班牙至中亚，重塑丝路与知识保存。", "en": "Spans Iberia to Central Asia within a century, reshaping Eurasian trade & science." },
+      "questionTags": ["ming", "wai"]
+    },
+    {
+      "year": 962,
+      "title": { "zh": "奥托一世加冕神圣罗马皇帝", "en": "Otto I Crowned Holy Roman Emperor" },
+      "chinaParallel": { "zh": "960 赵匡胤建立北宋", "en": "960 Zhao Kuangyin Founds Song" },
+      "significance": { "zh": "同代双轨对照：北宋高度集权单一法统 vs 欧洲皇帝需教皇加冕与诸侯分权。", "en": "Striking sync: centralized Song single-CA monarchy vs. papal-crowned decentralized HRE." },
+      "questionTags": ["ming", "di"]
+    },
+    {
+      "year": 1206,
+      "title": { "zh": "蒙古帝国兴起", "en": "Mongol Empire Unites Steppe" },
+      "chinaParallel": { "zh": "南宋中期 → 1279 崖山", "en": "Mid-Southern Song → 1279 Yamen" },
+      "significance": { "zh": "草原力量第一次把东亚、中亚、东欧直接连成陆上网络。", "en": "Steppe network directly links East Asia, Persia, and Eastern Europe." },
+      "questionTags": ["wai", "bing"]
+    },
+    {
+      "year": 1347,
+      "title": { "zh": "欧洲黑死病大流行", "en": "Black Death in Europe" },
+      "chinaParallel": { "zh": "1351 元末红巾军起义", "en": "1351 Red Turban Rebellion" },
+      "significance": { "zh": "人口骤减抬高劳动力价格，推动西欧农奴制瓦解。", "en": "Demographic shock raises wages and loosens Western European serfdom." },
+      "questionTags": ["qian"]
+    },
+    {
+      "year": 1492,
+      "title": { "zh": "哥伦布抵达美洲", "en": "Columbus Reaches the Americas" },
+      "chinaParallel": { "zh": "明中期（郑和早半世纪已停航）", "en": "Mid-Ming (post-Zheng He)" },
+      "significance": { "zh": "大西洋贸易与美洲白银重塑全球财政与生态边界。", "en": "Atlantic networks & American silver transform global finance and ecology." },
+      "questionTags": ["qian", "wai"]
+    },
+    {
+      "year": 1517,
+      "title": { "zh": "马丁·路德宗教改革", "en": "Protestant Reformation" },
+      "chinaParallel": { "zh": "1508 王阳明龙场悟道", "en": "1508 Wang Yangming" },
+      "significance": { "zh": "印刷术叠加思想分叉，动摇天主教会垄断解释权。", "en": "Print + theology fractures papal monopoly on legitimacy." },
+      "questionTags": ["ming"]
+    },
+    {
+      "year": 1789,
+      "title": { "zh": "法国大革命与工业革命起飞", "en": "French Revolution & Industrial Takeoff" },
+      "chinaParallel": { "zh": "乾隆末年（1793 马戛尔尼来华）", "en": "Late Qianlong (1793 Macartney)" },
+      "significance": { "zh": "人民主权 + 化石能源同时上线，彻底跳出农业帝国旧循环。", "en": "Popular sovereignty + industrial energy exit the ancient agrarian cycle." },
+      "questionTags": ["ming", "qian", "wai"]
+    }
+  ],
+  "sliceRoadmap": [
+    {
+      "id": "five-dynasties-early-song",
+      "code": "SLICE-01",
+      "range": "907 – 1005 CE",
+      "title": { "zh": "五代十国 → 北宋初制度转向", "en": "Five Dynasties → Early Northern Song" },
+      "status": "live",
+      "focus": {
+        "zh": "骄兵拥立如何被宋太祖用极致的权限隔离锁死，以及由此产生的“防内成功、御外失衡”代价。",
+        "en": "How warlord coup loops were locked down via extreme privilege isolation—and the military price paid at the frontier."
+      }
+    },
+    {
+      "id": "pre-qin-to-han",
+      "code": "SLICE-02",
+      "range": "770 BCE – 220 CE",
+      "title": { "zh": "春秋战国 → 秦汉大一统模板", "en": "Warring States → Qin-Han Imperial Template" },
+      "status": "next",
+      "focus": {
+        "zh": "分封制如何瓦解、郡县官僚机器如何搭建，并与同期希腊城邦与罗马帝国并轨对照。",
+        "en": "From feudal collapse to bureaucratic empire, paired side-by-side with Greece and Rome."
+      }
+    },
+    {
+      "id": "wei-jin-to-tang",
+      "code": "SLICE-03",
+      "range": "220 – 907 CE",
+      "title": { "zh": "魏晋门阀 → 隋唐兴衰与安史死亡链", "en": "Wei-Jin Clans → Tang & the An Lushan Death Chain" },
+      "status": "queued",
+      "focus": {
+        "zh": "九品中正到科举、均田府兵到节度使，以及 476 西罗马灭亡 vs 589 隋统一的欧亚大分叉。",
+        "en": "From aristocratic clans to civil exams, and the 476 vs. 589 Eurasia divergence."
+      }
+    },
+    {
+      "id": "song-reform-to-yamen",
+      "code": "SLICE-04",
+      "range": "1005 – 1279 CE",
+      "title": { "zh": "王安石变法、靖康之变与南宋偏安", "en": "Wang Anshi Reforms, Jingkang & Southern Song" },
+      "status": "queued",
+      "focus": {
+        "zh": "改革如何死于执行层与党争、战略缓冲国误判（联金灭辽 / 联蒙灭金），以及商业繁荣的双向悖论。",
+        "en": "Reform capture, buffer-state blunders, and the paradox of commercial richness alongside military fragility."
+      }
+    }
+  ]
+}

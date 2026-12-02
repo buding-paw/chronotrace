@@ -1,0 +1,117 @@
+{
+  "projectName": "ChronoTrace",
+  "version": "0.1.0",
+  "author": {
+    "name": "Benno Xiao",
+    "handle": "buding-paw",
+    "githubUrl": "https://github.com/buding-paw",
+    "tagline": {
+      "zh": "把历史当作没有设计者的巨型分布式遗留系统来读——一边学习，一边由 AI 增量构建。",
+      "en": "Reading history as an undesigned distributed legacy system — learned in public, incrementally built by AI."
+    }
+  },
+  "philosophy": {
+    "zh": "核心 20% 不是背诵编年表，而是底层约束（地理与人口）+ 七道题机制 + 锚点索引 + 史实/解释/争议的分层边界。剩下的 80% 是按好奇心加载的 commit log。",
+    "en": "The core 20% of history is not rote memorization: it is hardware constraints (geography & demographics), 7 recurring governance mechanisms, anchor milestones, and explicit separation of fact, interpretation, and historiography. The remaining 80% is an on-demand commit log."
+  },
+  "questions": [
+    {
+      "key": "ming",
+      "glyph": { "zh": "名", "en": "LEG" },
+      "name": { "zh": "合法性", "en": "Legitimacy" },
+      "corePrompt": {
+        "zh": "凭什么是你坐在这张椅子上？",
+        "en": "Why do people accept your authority to rule?"
+      },
+      "systemAnalogy": {
+        "zh": "根证书（Root CA）：中国只有一个天命 CA，中世纪欧洲有教皇与王权双 CA 互掣。",
+        "en": "Root CA: Imperial China ran a single Root CA (Mandate of Heaven); Medieval Europe ran dual CAs (Papacy vs. Crown)."
+      },
+      "accent": "#C084FC"
+    },
+    {
+      "key": "qian",
+      "glyph": { "zh": "钱", "en": "FIS" },
+      "name": { "zh": "土地与财政", "en": "Land & Fiscal" },
+      "corePrompt": {
+        "zh": "税从哪来？土地兼并后如何养活国家机器？",
+        "en": "Where does revenue come from when land concentrates?"
+      },
+      "systemAnalogy": {
+        "zh": "资源配额与内存泄漏：少数节点独占资源导致调度器饿死。",
+        "en": "Resource quota & memory leak: land hoarding starves the central scheduler of tax throughput."
+      },
+      "accent": "#FBBF24"
+    },
+    {
+      "key": "bing",
+      "glyph": { "zh": "兵", "en": "MIL" },
+      "name": { "zh": "军队归属", "en": "Military Control" },
+      "corePrompt": {
+        "zh": "刀把子在谁手里？能打的军队为什么最容易造反？",
+        "en": "Who holds the sword—and how do you keep strong armies loyal?"
+      },
+      "systemAnalogy": {
+        "zh": "root 权限隔离：过度收权防内乱会牺牲战力（安全与可用性的经典取舍）。",
+        "en": "Root privilege isolation: locking down generals prevents coups at the cost of battlefield latency."
+      },
+      "accent": "#F87171"
+    },
+    {
+      "key": "di",
+      "glyph": { "zh": "地", "en": "GEO" },
+      "name": { "zh": "中央与地方", "en": "Center vs. Local" },
+      "corePrompt": {
+        "zh": "疆域太大必须委托代理，怎么防止分公司变成藩镇？",
+        "en": "Empires must delegate—how do you stop regional nodes from going rogue?"
+      },
+      "systemAnalogy": {
+        "zh": "中心化 vs 分布式自治：节点权限过高就分叉割据，过低就延迟瘫痪。",
+        "en": "Centralization vs. autonomy: unchecked regional nodes fork into warlordism; over-centralization stalls local response."
+      },
+      "accent": "#38BDF8"
+    },
+    {
+      "key": "ren",
+      "glyph": { "zh": "人", "en": "TAL" },
+      "name": { "zh": "精英吸纳", "en": "Elite Recruitment" },
+      "corePrompt": {
+        "zh": "聪明人能不能进体制？进不来就会去拆台。",
+        "en": "Can capable talent enter the system—or will they organize outside it?"
+      },
+      "systemAnalogy": {
+        "zh": "标准化招聘管道：科举像大规模笔试，打破门阀但后期容易应试过拟合。",
+        "en": "Standardized hiring pipeline: civil exams broke aristocratic monopolies but risked overfitting to exam orthodoxy."
+      },
+      "accent": "#34D399"
+    },
+    {
+      "key": "chuan",
+      "glyph": { "zh": "传", "en": "SUC" },
+      "name": { "zh": "权力传承", "en": "Succession" },
+      "corePrompt": {
+        "zh": "你走了谁来接班？交接时怎样不脑裂？",
+        "en": "How does leadership transfer without triggering a civil war?"
+      },
+      "systemAnalogy": {
+        "zh": "主节点选主协议：规则确定则减少内耗，缺协议就陷入兵变或兄弟猜忌。",
+        "en": "Leader election protocol: deterministic succession avoids split-brain coups and succession crises."
+      },
+      "accent": "#FB923C"
+    },
+    {
+      "key": "wai",
+      "glyph": { "zh": "外", "en": "EXT" },
+      "name": { "zh": "外部压力", "en": "External Threat" },
+      "corePrompt": {
+        "zh": "外部对手是谁？草原骑兵还是代差对手？",
+        "en": "Who pressures the perimeter—steppe cavalry or asymmetric rivals?"
+      },
+      "systemAnalogy": {
+        "zh": "边界防火墙与 DDoS：丢失燕云防线等于撤掉核心网关，只能靠纵深和付费买平安。",
+        "en": "Perimeter firewall: losing the Yanyun mountain wall removed the natural firewall, forcing costly tribute or defense-in-depth."
+      },
+      "accent": "#818CF8"
+    }
+  ]
+}

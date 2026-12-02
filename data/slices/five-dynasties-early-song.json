@@ -1,0 +1,2023 @@
+{
+  "id": "five-dynasties-early-song",
+  "code": "SLICE-01",
+  "title": {
+    "zh": "五代十国 → 北宋初制度转向",
+    "en": "Five Dynasties → Early Northern Song"
+  },
+  "subtitle": {
+    "zh": "从“兵强马壮者为之”的 53 年政变死循环，到宋初极致的军政分权与南北均势",
+    "en": "From a 53-year military-coup loop to Song's extreme privilege isolation and multipolar balance"
+  },
+  "startYear": 907,
+  "endYear": 1005,
+  "status": "live",
+  "thesis": {
+    "zh": "北宋不是凭空变“弱”的：五代 53 年连环兵变和 936 年燕云十六州丢失，共同锁死了宋初的制度选择——把防内乱（root 权限隔离）做到极致，代价是军队战斗力与财政弹性长期承压。",
+    "en": "The Song did not turn militarily cautious by accident: 53 years of barracks coups plus the 936 loss of the Yanyun frontier forced an architecture optimized for coup-proofing at the expense of battlefield agility."
+  },
+  "deathChain": {
+    "zh": "755 安史之乱 → 均田/府兵崩坏 → 节度使兼掌兵财民（钱→兵→地死亡链）→ 907–960 骄兵拥立死循环 → 961 宋初极端分权补丁 → 979/986 北伐受挫 → 1004 澶渊之盟以财换安",
+    "en": "755 An Lushan → Fiscal/Militia Collapse → Warlords Seize Coin, Sword & Land → 907–960 Coup Loop → 961 Song Hard-Isolation Patch → 979/986 Frontier Defeats → 1004 Chanyuan Peace-by-Subsidy"
+  },
+  "bennoOverview": {
+    "kind": "benno",
+    "date": "2026-12-01",
+    "text": {
+      "zh": "听宋太祖平后蜀、全师雄之乱、孟昶之死和劝武将读书后，拿七道题拆了一遍赵匡胤：不能片面给历史人物贴好坏标签，而且宋朝人写的五代前朝史料大概率自带胜者滤镜。防内成功与御外吃力，本来就是同一套设计的正反面。",
+      "en": "Re-analyzing Zhao Kuangyin through the 7-Questions lens (Shu campaign, Quan Shixiong rebellion, Meng Chang's death, persuading generals to read): historical actors shouldn't be flattened into heroes/villains, and Song records of conquered dynasties carry clear victor bias. Coup-proofing and frontier fragility are two sides of the exact same architecture."
+    }
+  },
+  "lanes": [
+    {
+      "id": "central-plains",
+      "name": { "zh": "中原主政权", "en": "Central Plains" },
+      "shortCode": "CORE",
+      "region": "china",
+      "accent": "#E59A4B",
+      "description": {
+        "zh": "后梁→后唐→后晋→后汉→后周→北宋，正统叙事与军政重构主战场。",
+        "en": "Later Liang through Northern Song—the primary theater of succession coups and civil-military redesign."
+      }
+    },
+    {
+      "id": "northern-steppe",
+      "name": { "zh": "北方契丹与北汉", "en": "Liao & N. Han" },
+      "shortCode": "STEPPE",
+      "region": "china",
+      "accent": "#F46B6B",
+      "description": {
+        "zh": "契丹（辽）拿下燕云后完成长城以南的制度扎根，与附庸北汉构成北方长期压力。",
+        "en": "Khitan Liao acquires the Yanyun mountain wall and backs Northern Han as a frontier wedge."
+      }
+    },
+    {
+      "id": "jiangnan",
+      "name": { "zh": "江南政权", "en": "Jiangnan" },
+      "shortCode": "JIANGNAN",
+      "region": "china",
+      "accent": "#34D399",
+      "description": {
+        "zh": "吴/南唐与吴越在乱世中保境安民，加速中国经济与文化重心南移。",
+        "en": "Southern Tang and Wuyue preserve relative prosperity, accelerating China's southern economic shift."
+      }
+    },
+    {
+      "id": "bashu",
+      "name": { "zh": "巴蜀政权", "en": "Ba-Shu" },
+      "shortCode": "SHU",
+      "region": "china",
+      "accent": "#A78BFA",
+      "description": {
+        "zh": "前蜀与后蜀凭天险偏安；965 年宋灭后蜀后的暴乱暴露了军事征服与地方治理的落差。",
+        "en": "Former and Later Shu thrive behind mountain passes until Song's 965 conquest exposes post-war governance failure."
+      }
+    },
+    {
+      "id": "lingnan",
+      "name": { "zh": "荆楚与岭南", "en": "South & Lingnan" },
+      "shortCode": "SOUTH",
+      "region": "china",
+      "accent": "#818CF8",
+      "description": {
+        "zh": "荆南、马楚、南汉等割据政权，是北宋“先南后北”战略最先拿下的通道与财源。",
+        "en": "Jingnan, Chu, and Southern Han—first stepping stones in Song's 'South First, North Later' unification plan."
+      }
+    },
+    {
+      "id": "world-sync",
+      "name": { "zh": "世界同步轨", "en": "World Sync" },
+      "shortCode": "WORLD",
+      "region": "world",
+      "accent": "#38BDF8",
+      "description": {
+        "zh": "同一世纪的欧洲与地中海：奥托一世加冕神圣罗马帝国、拜占庭复兴、维京远航。",
+        "en": "10th-century Eurasia & Atlantic: Otto I's Holy Roman Empire, Byzantine resurgence, and Norse voyages."
+      }
+    }
+  ],
+  "regimes": [
+    {
+      "id": "later-liang",
+      "laneId": "central-plains",
+      "name": { "zh": "后梁", "en": "Later Liang" },
+      "shortName": { "zh": "后梁", "en": "L. Liang" },
+      "startYear": 907,
+      "endYear": 923,
+      "capital": { "zh": "开封 / 洛阳", "en": "Kaifeng / Luoyang" },
+      "founder": { "zh": "朱温（梁太祖）", "en": "Zhu Wen" },
+      "tagline": {
+        "zh": "节度使正式撕掉唐朝外衣，开启五代武人轮流坐庄。",
+        "en": "Warlords drop the Tang facade, launching the Five Dynasties succession cycle."
+      },
+      "systemArchetype": {
+        "zh": "藩镇接管主节点 · 暴力篡位零合法性缓冲",
+        "en": "Warlord Takeover · Zero Legitimacy Buffer"
+      },
+      "questions": [
+        {
+          "question": "ming",
+          "status": "critical",
+          "summary": { "zh": "白马驿杀尽唐末士族并弑君篡位，只剩赤裸武力背书。", "en": "Purged Tang aristocrats and deposed the emperor; authority rested on raw force alone." },
+          "analogy": { "zh": "自签证书无人互认，任何更强节点都可推翻重签。", "en": "Self-signed certificate with zero trust chain." }
+        },
+        {
+          "question": "chuan",
+          "status": "critical",
+          "summary": { "zh": "朱温父子相残（朱友珪弑父），传承彻底失序。", "en": "Parricide among Zhu Wen's sons shattered succession instantly." }
+        },
+        {
+          "question": "wai",
+          "status": "critical",
+          "summary": { "zh": "与河东沙陀李克用/李存勖死磕十六年，耗尽国力。", "en": "Sixteen years of attritional war against Shatuo warlords in Shanxi." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "907 年朱温逼唐哀帝禅位建后梁，唐朝 289 年国祚正式终结，此后开封逐渐取代长安成为中原政治中心。", "en": "In 907, Zhu Wen forced Emperor Ai to abdicate, ending 289 years of Tang rule and shifting the political center east toward Kaifeng." },
+          "source": { "zh": "《资治通鉴》卷二百六十六", "en": "Zizhi Tongjian, Vol. 266" }
+        },
+        {
+          "kind": "interp",
+          "text": { "zh": "五代不是突发混乱，而是 755 年安史之乱后 150 年藩镇割据的终极摊牌形态。", "en": "The Five Dynasties were not a sudden collapse but the terminal phase of 150 years of post-An Lushan warlordism." }
+        }
+      ],
+      "figureIds": ["zhu-wen"]
+    },
+    {
+      "id": "later-tang",
+      "laneId": "central-plains",
+      "name": { "zh": "后唐", "en": "Later Tang" },
+      "shortName": { "zh": "后唐", "en": "L. Tang" },
+      "startYear": 923,
+      "endYear": 936,
+      "capital": { "zh": "洛阳", "en": "Luoyang" },
+      "founder": { "zh": "李存勖（沙陀）", "en": "Li Cunxu (Shatuo)" },
+      "tagline": {
+        "zh": "沙陀骑兵灭后梁、吞前蜀，短暂最接近统一却死于骄兵与内耗。",
+        "en": "Shatuo cavalry crushed Liang and Former Shu, only to implode from mutinous troops."
+      },
+      "systemArchetype": {
+        "zh": "高武力快扩张 · 缺乏财政与军纪治理",
+        "en": "High-Throughput Conquest · Unmanaged Troop Mutiny"
+      },
+      "questions": [
+        {
+          "question": "bing",
+          "status": "critical",
+          "summary": { "zh": "李存勖灭梁后吝啬赏赐、宠信伶官，引发邺都兵变身死；明宗李嗣源靠兵变上台。", "en": "Withheld rewards after conquest, triggering the Yedu mutiny; military loyalty belonged to commanders, not the throne." }
+        },
+        {
+          "question": "di",
+          "status": "tension",
+          "summary": { "zh": "925 年灭前蜀却无法消化巴蜀，很快分化出后蜀孟知祥。", "en": "Conquered Former Shu in 925 but failed to consolidate it, spawning Later Shu." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "后唐是五代疆域最大的一朝，一度控制北方核心及巴蜀，但在 936 年被女婿石敬瑭借契丹兵推翻。", "en": "Later Tang held the largest territory of the Five Dynasties until Shi Jingtang overthrew it in 936 with Khitan troops." },
+          "source": { "zh": "《旧五代史》《新五代史》", "en": "Old & New History of the Five Dynasties" }
+        },
+        {
+          "kind": "interp",
+          "text": { "zh": "欧阳修《伶官传序》将李存勖速亡归咎于宠信伶人，但底层结构是五代骄兵把拥立皇帝当成了“发奖金”机制。", "en": "While Song moralists blamed Li Cunxu's fondness for actors, the deeper cause was a mercenary army treating coups as bonus payouts." }
+        }
+      ],
+      "figureIds": ["feng-dao", "shi-jingtang"]
+    },
+    {
+      "id": "later-jin",
+      "laneId": "central-plains",
+      "name": { "zh": "后晋", "en": "Later Jin" },
+      "shortName": { "zh": "后晋", "en": "L. Jin" },
+      "startYear": 936,
+      "endYear": 947,
+      "capital": { "zh": "开封", "en": "Kaifeng" },
+      "founder": { "zh": "石敬瑭", "en": "Shi Jingtang" },
+      "tagline": {
+        "zh": "用燕云十六州换皇位，让中原此后四百年直面华北无险可守。",
+        "en": "Traded the Yanyun Sixteen Prefectures for a throne, stripping North China's mountain shield for 400+ years."
+      },
+      "systemArchetype": {
+        "zh": "拆掉防火墙换短期启动 · 外部依赖反噬",
+        "en": "Firewall Disabled for Bootstrapping · External Lock-In"
+      },
+      "questions": [
+        {
+          "question": "wai",
+          "status": "critical",
+          "summary": { "zh": "割让燕云十六州并称“儿皇帝”，长城防线整体南退至无险可守的华北平原。", "en": "Ceded the Great Wall passes to Khitan Liao, exposing the North China Plain to cavalry raids." },
+          "analogy": { "zh": "为了借外部算力启动，把边界防火墙和内网网关交了出去。", "en": "Surrendered the perimeter firewall to an external creditor." }
+        },
+        {
+          "question": "ming",
+          "status": "critical",
+          "summary": { "zh": "石重贵试图摆脱契丹称孙不称臣，立刻招致 947 年契丹大军直入开封灭国。", "en": "When Shi Chonggui resisted vassalage, Khitan armies marched straight into Kaifeng in 947." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "936 年石敬瑭割让幽、蓟、瀛、莫等十六州予契丹，直到 1368 年明军北伐才重新由中原王朝全面收回。", "en": "The Sixteen Prefectures ceded in 936 were not fully recovered by a China-based dynasty until Ming forces took Dadu in 1368." },
+          "source": { "zh": "《资治通鉴》卷二百八十", "en": "Zizhi Tongjian, Vol. 280" }
+        }
+      ],
+      "figureIds": ["shi-jingtang", "feng-dao"]
+    },
+    {
+      "id": "later-han",
+      "laneId": "central-plains",
+      "name": { "zh": "后汉", "en": "Later Han" },
+      "shortName": { "zh": "后汉", "en": "L. Han" },
+      "startYear": 947,
+      "endYear": 951,
+      "capital": { "zh": "开封", "en": "Kaifeng" },
+      "founder": { "zh": "刘知远", "en": "Liu Zhiyuan" },
+      "tagline": {
+        "zh": "五代最短一朝（仅 4 年），幼主猜忌重臣直接逼出郭威反叛。",
+        "en": "Shortest of the Five Dynasties (4 years); a paranoid young emperor provoked Guo Wei's coup."
+      },
+      "systemArchetype": {
+        "zh": "脆弱接班 · 信任崩塌触发强制故障转移",
+        "en": "Fragile Succession · Trust Collapse Triggers Failover"
+      },
+      "questions": [
+        {
+          "question": "chuan",
+          "status": "critical",
+          "summary": { "zh": "刘知远在位一年病死，18 岁隐帝刘承祐诛杀顾命大臣并屠郭威全族，反被郭威推翻。", "en": "Founder died within a year; his teenage heir executed senior regents and massacred Guo Wei's family, sealing his own doom." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "后汉亡后，刘知远弟刘崇在太原建北汉，长期依附契丹成为北宋统一的最后钉子户。", "en": "After Later Han fell, Liu Chong founded Northern Han in Taiyuan under Liao protection, lasting until 979." },
+          "source": { "zh": "《资治通鉴》卷二百九十", "en": "Zizhi Tongjian, Vol. 290" }
+        }
+      ],
+      "figureIds": ["guo-wei", "feng-dao"]
+    },
+    {
+      "id": "later-zhou",
+      "laneId": "central-plains",
+      "name": { "zh": "后周", "en": "Later Zhou" },
+      "shortName": { "zh": "后周", "en": "L. Zhou" },
+      "startYear": 951,
+      "endYear": 960,
+      "capital": { "zh": "开封", "en": "Kaifeng" },
+      "founder": { "zh": "郭威 → 柴荣", "en": "Guo Wei → Chai Rong" },
+      "tagline": {
+        "zh": "五代治理的最高点：整顿禁军、恢复财政、开启统一进程，却栽在 39 岁早逝。",
+        "en": "Peak governance of the Five Dynasties—army reform, fiscal recovery, and unification—cut short at age 39."
+      },
+      "systemArchetype": {
+        "zh": "强人重构有效 · 但未制度化的单点依赖（人亡政易）",
+        "en": "High-Skill Refactor · Single-Point-of-Failure Leadership"
+      },
+      "questions": [
+        {
+          "question": "bing",
+          "status": "reformed",
+          "summary": { "zh": "高平之战后柴荣大刀阔斧淘汰老弱、新建殿前司精兵，赵匡胤由此崛起。", "en": "After Gaoping, Chai Rong purged weak units and built elite Palace Corps—elevating Zhao Kuangyin." },
+          "analogy": { "zh": "重造核心内核，但把超级权限集中到了殿前都点检一人手里。", "en": "Rebuilt the core engine, unintentionally handing root access to the Palace Corps commander." }
+        },
+        {
+          "question": "qian",
+          "status": "reformed",
+          "summary": { "zh": "均定田赋、毁佛铸钱、兴修漕运，为北宋统一攒下第一桶钱粮。", "en": "Reformed land taxes, melted bronze statues into coinage, and cleared canals—bankrolling Song's later unification." }
+        },
+        {
+          "question": "chuan",
+          "status": "critical",
+          "summary": { "zh": "959 年柴荣 39 岁病逝、7 岁幼子继位，立刻复现“主少国疑 + 强将握兵”的致命格局。", "en": "Chai Rong died at 39 leaving a 7-year-old heir—recreating the classic 'child emperor + armed general' fault condition." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "柴荣在位仅五年半，夺取南唐江北十四州、北伐四十二天收复三关三州，打下北宋统一的基础。", "en": "In just 5.5 years, Chai Rong seized 14 prefectures north of the Yangtze from Southern Tang and recovered three frontier passes from Liao." },
+          "source": { "zh": "《资治通鉴》卷二百九十二至二百九十四", "en": "Zizhi Tongjian, Vols. 292–294" }
+        },
+        {
+          "kind": "benno",
+          "date": "2026-11-24",
+          "text": { "zh": "结构决定方向，但柴荣 39 岁早死是典型“个人在关键路口决定往哪拐弯”的节点——制度还没固化，人一走系统立刻被赵匡胤接管。", "en": "Structure sets direction, but Chai Rong's early death at 39 shows how individual contingencies steer forks before institutions harden." }
+        }
+      ],
+      "figureIds": ["guo-wei", "chai-rong", "zhao-kuangyin", "feng-dao"]
+    },
+    {
+      "id": "northern-song",
+      "laneId": "central-plains",
+      "name": { "zh": "北宋（建国至澶渊）", "en": "Northern Song (Founding–Chanyuan)" },
+      "shortName": { "zh": "北宋", "en": "N. Song" },
+      "startYear": 960,
+      "endYear": 1127,
+      "sliceStartYear": 960,
+      "sliceEndYear": 1005,
+      "capital": { "zh": "东京（开封）", "en": "Kaifeng (Dongjing)" },
+      "founder": { "zh": "赵匡胤（宋太祖）", "en": "Zhao Kuangyin (Taizu)" },
+      "accent": "#2DD4BF",
+      "tagline": {
+        "zh": "用极致的权限拆分永久终结唐末五代藩镇兵变，同时埋下冗兵冗官与对外疲软的结构基因。",
+        "en": "Ended 200 years of warlord coups via radical privilege isolation—at the structural cost of military latency and bloated payrolls."
+      },
+      "systemArchetype": {
+        "zh": "最小权限微服务架构 · 安全性拉满 / 吞吐与战力承压",
+        "en": "Least-Privilege Microservices · Max Security / High Overhead"
+      },
+      "questions": [
+        {
+          "question": "ming",
+          "status": "stable",
+          "summary": { "zh": "和平禅让 + 不杀功臣 + 崇文抑武，迅速赢得士大夫认同，终结“兵强马壮者为天子”。", "en": "Bloodless transfer, sparing generals, and elevating civil literati rebuilt lasting dynastic legitimacy." }
+        },
+        {
+          "question": "qian",
+          "status": "tension",
+          "summary": { "zh": "设转运使把地方余财全数收归中央，初期极富，但长期养庞大募兵与官僚埋下“积贫”隐患。", "en": "Fiscal intendants drained surplus revenue to Kaifeng—rich early on, yet inflated troop & civil payrolls eroded margins." }
+        },
+        {
+          "question": "bing",
+          "status": "asymmetric",
+          "summary": { "zh": "枢密院掌调兵不带兵，三衙带兵不调兵，辅以更戍法（兵不识将）与阵图遥控——防内满分，打硬仗严重掣肘。", "en": "Split mobilization (Privy Council) from command (Three Guards), plus rotating garrisons—zero coups, sluggish warfare." },
+          "analogy": { "zh": "把部署权限、执行权限、密钥审批拆给三个互不隶属的服务，极度安全但故障响应慢半拍。", "en": "Three-way separation of deploy, execute, and key approval—bulletproof internally, slow under external attack." }
+        },
+        {
+          "question": "di",
+          "status": "reformed",
+          "summary": { "zh": "文官知州 + 通判互相牵制，路级分设帅漕宪仓四司互不统属，彻底根除节度使尾大不掉。", "en": "Civil prefects paired with vice-prefects and four parallel circuit commissions eliminated regional warlordism forever." }
+        },
+        {
+          "question": "ren",
+          "status": "reformed",
+          "summary": { "zh": "大幅扩招科举、创殿试与糊名誊录，把寒门士人全面吸纳为皇权合伙人（“与士大夫治天下”）。", "en": "Expanded civil exams with blind grading and palace finals, turning literati into co-governors." }
+        },
+        {
+          "question": "chuan",
+          "status": "tension",
+          "summary": { "zh": "976 年“烛影斧声”兄终弟及引发千年疑云，太宗清洗太祖系后确立嫡系继承。", "en": "976 brother-to-brother succession ('Candle Shadows & Axe Sounds') stayed controversial before stabilizing." }
+        },
+        {
+          "question": "wai",
+          "status": "asymmetric",
+          "summary": { "zh": "高粱河（979）、雍熙（986）两度北伐燕云惨败；1004 澶渊之盟以岁币换来约 120 年和平。", "en": "Two failed campaigns to retake Yanyun (979, 986) led to the 1004 Chanyuan Treaty buying ~120 years of peace." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "赵普提出“稍夺其权，制其钱谷，收其精兵”十二字方略，961 年起通过赎买式交权平稳解除禁军大将兵权。", "en": "Following Zhao Pu's 12-character blueprint ('gradually curb power, control finances, absorb elite troops'), Taizu peacefully bought out senior generals' commands from 961." },
+          "source": { "zh": "李焘《续资治通鉴长编》卷二", "en": "Xu Zizhi Tongjian Changbian, Vol. 2" }
+        },
+        {
+          "kind": "interp",
+          "text": { "zh": "宋初分权并非“重文轻武”的审美偏好，而是针对唐末五代 200 年军阀死循环的精准制度补丁——只是后来演变成过拟合。", "en": "Song's civil-over-military design was a rational patch for 200 years of warlordism that eventually overfit to internal threats." }
+        },
+        {
+          "kind": "benno",
+          "date": "2026-11-24",
+          "text": { "zh": "宋朝分权就像把安全性和权限隔离做到极致，可用性（打硬仗能力）自然下来：防内成功，御外失败。", "en": "Song's power split pushed security and isolation to the limit, trading away battlefield availability—coup-proof internally, brittle externally." }
+        }
+      ],
+      "figureIds": ["zhao-kuangyin", "zhao-pu", "zhao-guangyi", "kou-zhun"]
+    },
+    {
+      "id": "liao",
+      "laneId": "northern-steppe",
+      "name": { "zh": "契丹 / 辽", "en": "Khitan / Liao Dynasty" },
+      "shortName": { "zh": "契丹 / 辽", "en": "Liao" },
+      "startYear": 907,
+      "endYear": 1125,
+      "sliceStartYear": 907,
+      "sliceEndYear": 1005,
+      "capital": { "zh": "上京临潢府（五京制）", "en": "Shangjing (Five-Capital System)" },
+      "founder": { "zh": "耶律阿保机（辽太祖）", "en": "Yelü Abaoji" },
+      "tagline": {
+        "zh": "游牧与农耕并治的“南北面官”二元帝国，手握燕云长城防线与骑兵机动优势。",
+        "en": "A dual-administration empire governing steppe tribes and Han farmers separately while holding the Yanyun mountain wall."
+      },
+      "systemArchetype": {
+        "zh": "多租户双轨架构（南面汉制 / 北面部落制）",
+        "en": "Dual-Tenant Architecture (Steppe Military + Han Fiscal)"
+      },
+      "questions": [
+        {
+          "question": "di",
+          "status": "reformed",
+          "summary": { "zh": "“因俗而治”设北面官管契丹部落军事、南面官用唐宋官制管燕云汉民赋税。", "en": "Northern Chancellery managed steppe military; Southern Chancellery taxed Yanyun Han populations using Tang-style offices." },
+          "analogy": { "zh": "异构工作负载不强行统一运行时，分双集群隔离治理。", "en": "Heterogeneous workloads isolated on two specialized runtimes rather than forced onto one." }
+        },
+        {
+          "question": "bing",
+          "status": "stable",
+          "summary": { "zh": "兼具草原骑兵机动、幽云汉人步兵与重装铁骑，979、986 两度击溃北宋主力。", "en": "Combined steppe horse archers with Yanyun siege/infantry resources, routing Song armies in 979 and 986." }
+        },
+        {
+          "question": "wai",
+          "status": "stable",
+          "summary": { "zh": "936 得燕云后从掠夺转为战略均势；1004 澶渊之盟以“兄弟之国”确立对等法统与稳定贸易。", "en": "Evolved from raids to parity; the 1004 Chanyuan Treaty secured diplomatic equality, annual silver/silk, and border trade." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "耶律阿保机 907 年统一契丹八部、916 年正式称帝；947 年耶律德光入开封后改国号大辽。", "en": "Yelü Abaoji unified the eight Khitan tribes in 907 and proclaimed emperor in 916; Yelü Deguang adopted the dynastic name Great Liao in 947." },
+          "source": { "zh": "《辽史》本纪第一、第四", "en": "History of Liao, Annals 1 & 4" }
+        },
+        {
+          "kind": "interp",
+          "text": { "zh": "把辽简单当成“北方蛮族”是传统中原史观盲区——它实质上是高度成熟、与宋平起平坐的征服王朝原型。", "en": "Treating Liao as mere 'nomadic raiders' misses the reality: it pioneered the mature dual-governance conquest dynasty model." }
+        }
+      ],
+      "figureIds": ["yelu-abaoji", "xiao-chuo"]
+    },
+    {
+      "id": "northern-han",
+      "laneId": "northern-steppe",
+      "name": { "zh": "北汉", "en": "Northern Han" },
+      "shortName": { "zh": "北汉", "en": "N. Han" },
+      "startYear": 951,
+      "endYear": 979,
+      "capital": { "zh": "太原", "en": "Taiyuan" },
+      "founder": { "zh": "刘崇", "en": "Liu Chong" },
+      "tagline": {
+        "zh": "十国中唯一在北方的政权，依托太原险地与契丹撑腰死扛后周和北宋 28 年。",
+        "en": "The sole northern state among the Ten Kingdoms, surviving 28 years in Taiyuan as a Liao-backed buffer."
+      },
+      "systemArchetype": {
+        "zh": "地缘缓冲代理节点 · 靠大国背书续命",
+        "en": "Geopolitical Proxy Buffer · Patron-Dependent Node"
+      },
+      "questions": [
+        {
+          "question": "wai",
+          "status": "asymmetric",
+          "summary": { "zh": "称辽为“叔皇帝”，用极高岁贡换取辽军救援，抵挡柴荣和赵匡胤多次亲征，直到 979 年被赵光义拔除。", "en": "Paid heavy tribute to Liao in exchange for military rescue until Song Taizong finally conquered Taiyuan in 979." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "979 年宋太宗灭北汉后夷平晋阳古城，并趁胜直接挥师幽州，反而酿成高粱河大败。", "en": "After conquering Northern Han and razing Taiyuan in 979, Taizong immediately marched exhausted troops on Youzhou, ending in disaster at Gaoliang River." },
+          "source": { "zh": "《续资治通鉴长编》卷二十", "en": "Xu Zizhi Tongjian Changbian, Vol. 20" }
+        }
+      ],
+      "figureIds": ["zhao-guangyi"]
+    },
+    {
+      "id": "wu-southern-tang",
+      "laneId": "jiangnan",
+      "name": { "zh": "吴 → 南唐", "en": "Wu → Southern Tang" },
+      "shortName": { "zh": "吴 / 南唐", "en": "Wu / S. Tang" },
+      "startYear": 907,
+      "endYear": 975,
+      "capital": { "zh": "扬州 → 江宁（南京）", "en": "Yangzhou → Nanjing" },
+      "founder": { "zh": "杨行密系 → 李昪（937 代吴）", "en": "Yang Clan → Li Bian (937)" },
+      "tagline": {
+        "zh": "南方十国实力与文化之冠，但丢掉淮南屏障后无力抗衡中原大一统。",
+        "en": "Richest and most cultured of the Ten Kingdoms, yet strategically indefensible once it lost the Huai River line."
+      },
+      "systemArchetype": {
+        "zh": "高富庶低纵深节点 · 失去上游屏障后被动挨打",
+        "en": "High-Wealth Regional Hub · Vulnerable After Losing Buffer"
+      },
+      "questions": [
+        {
+          "question": "qian",
+          "status": "stable",
+          "summary": { "zh": "休养生息、经济繁盛、文风鼎盛（《韩熙载夜宴图》、南唐词坛）。", "en": "Thriving agriculture, commerce, and high art across the lower Yangtze." }
+        },
+        {
+          "question": "wai",
+          "status": "critical",
+          "summary": { "zh": "958 年被后周柴荣夺走江北十四州并去帝号，长江天险被削弱，975 年被北宋曹彬所灭。", "en": "Lost 14 prefectures north of the Yangtze to Chai Rong in 958, leaving Nanjing exposed to Song's 975 conquest." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "975 年北宋大将曹彬攻克金陵，尽量约束部下减少屠戮；后主李煜降宋，978 年七夕在开封去世。", "en": "Song general Cao Bin captured Nanjing in 975 with relatively restrained looting; Li Yu surrendered and died in Kaifeng in 978." },
+          "source": { "zh": "《续资治通鉴长编》卷十六", "en": "Xu Zizhi Tongjian Changbian, Vol. 16" }
+        },
+        {
+          "kind": "disputed",
+          "text": { "zh": "关于李煜因写《虞美人》被宋太宗用牵机药毒杀的说法，最早见于北宋中后期笔记（《默记》等），正史未明确记载，存在文学附会可能。", "en": "The famous story that Taizong poisoned Li Yu over his nostalgic poem appears only in later anecdotal notebooks, not primary annals." },
+          "source": { "zh": "王铚《默记》vs《宋史·南唐世家》", "en": "Wang Zhi's Moji vs. History of Song" }
+        }
+      ],
+      "figureIds": ["li-yu"]
+    },
+    {
+      "id": "wuyue",
+      "laneId": "jiangnan",
+      "name": { "zh": "吴越", "en": "Wuyue Kingdom" },
+      "shortName": { "zh": "吴越", "en": "Wuyue" },
+      "startYear": 907,
+      "endYear": 978,
+      "capital": { "zh": "杭州", "en": "Hangzhou" },
+      "founder": { "zh": "钱镠 → 钱俶", "en": "Qian Liu → Qian Chu" },
+      "tagline": {
+        "zh": "“善事中国、保境安民”，七十年免于大战，978 年主动纳土归宋保存了江南繁华底座。",
+        "en": "Seven decades of pragmatic diplomacy and waterworks—culminating in peaceful 978 submission to spare Jiangnan from war."
+      },
+      "systemArchetype": {
+        "zh": "优雅降级与和平并购（Graceful Shutdown）",
+        "en": "Graceful Shutdown & Peaceful Acquisition"
+      },
+      "questions": [
+        {
+          "question": "di",
+          "status": "stable",
+          "summary": { "zh": "钱氏三代修筑钱塘江海塘、疏浚太湖水利，为两宋“苏湖熟，天下足”打下基础设施。", "en": "Built seawalls and Taihu drainage infrastructure that underpinned Song's future economic heartland." }
+        },
+        {
+          "question": "wai",
+          "status": "reformed",
+          "summary": { "zh": "无论中原谁当皇帝皆奉正朔；978 年钱俶主动上表献十三州，换得全族荣华与百姓免于兵燹。", "en": "Recognized every Central Plains dynasty; Qian Chu voluntarily ceded 13 prefectures in 978 to spare civilians." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "978 年吴越国王钱俶向宋太宗献上十三州一军八十六县版籍，即史称“纳土归宋”，是五代十国最和平的统一案例。", "en": "In 978, King Qian Chu peacefully transferred 13 prefectures and 86 counties to Northern Song—the cleanest integration of the era." },
+          "source": { "zh": "《续资治通鉴长编》卷十九", "en": "Xu Zizhi Tongjian Changbian, Vol. 19" }
+        }
+      ],
+      "figureIds": ["qian-chu"]
+    },
+    {
+      "id": "former-shu",
+      "laneId": "bashu",
+      "name": { "zh": "前蜀", "en": "Former Shu" },
+      "shortName": { "zh": "前蜀", "en": "F. Shu" },
+      "startYear": 907,
+      "endYear": 925,
+      "capital": { "zh": "成都", "en": "Chengdu" },
+      "founder": { "zh": "王建", "en": "Wang Jian" },
+      "tagline": {
+        "zh": "借巴蜀天险安居一时，二代而亡于后唐大军。",
+        "en": "Sheltered behind Sichuan's mountains for one generation before falling swiftly to Later Tang."
+      },
+      "systemArchetype": {
+        "zh": "孤岛地理红利 · 接班失速即崩",
+        "en": "Mountain Sandbox · Collapses on Second-Gen Drift"
+      },
+      "questions": [
+        {
+          "question": "chuan",
+          "status": "critical",
+          "summary": { "zh": "王建之后王衍荒怠，925 年后唐军入蜀仅数月即降。", "en": "Successor Wang Yan neglected governance; Later Tang took Chengdu in months." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "925 年后唐灭前蜀，留下孟知祥镇守成都；后者于 934 年称帝建立后蜀。", "en": "After Later Tang conquered Former Shu in 925, its governor Meng Zhixiang founded Later Shu in 934." },
+          "source": { "zh": "《资治通鉴》卷二百七十四", "en": "Zizhi Tongjian, Vol. 274" }
+        }
+      ],
+      "figureIds": []
+    },
+    {
+      "id": "later-shu",
+      "laneId": "bashu",
+      "name": { "zh": "后蜀", "en": "Later Shu" },
+      "shortName": { "zh": "后蜀", "en": "L. Shu" },
+      "startYear": 934,
+      "endYear": 965,
+      "capital": { "zh": "成都", "en": "Chengdu" },
+      "founder": { "zh": "孟知祥 → 孟昶", "en": "Meng Zhixiang → Meng Chang" },
+      "tagline": {
+        "zh": "巴蜀承平三十年的富庶小朝廷；66 天亡于北宋，却因宋军暴掠激出全蜀大起义。",
+        "en": "Thirty years of Sichuan prosperity fell to Song in 66 days—only for Song looting to ignite a massive Shu uprising."
+      },
+      "systemArchetype": {
+        "zh": "低烈度承平体系 · 被闪电击穿后触发治理排异",
+        "en": "Peacetime Enclave · Fast Conquest Followed by Rejection Shock"
+      },
+      "questions": [
+        {
+          "question": "qian",
+          "status": "stable",
+          "summary": { "zh": "孟昶治蜀三十年间农商安定、蜀刻雕版与词学兴盛，并非宋史渲染的单面荒淫。", "en": "Thirty years of calm enabled printing, silk, and commerce—far richer than later moral caricatures imply." }
+        },
+        {
+          "question": "bing",
+          "status": "critical",
+          "summary": { "zh": "久不经战，965 年面对宋军王全斌、刘光义南北夹击，仅 66 天即降。", "en": "Unprepared for seasoned Northern armies, Later Shu surrendered in 66 days." }
+        },
+        {
+          "question": "di",
+          "status": "critical",
+          "summary": { "zh": "宋军入蜀后贪暴掠财、克扣降兵，立刻激起全师雄十余万蜀人起义，北宋苦战两年才平定。", "en": "Song general Wang Quanbin's looting and abuses triggered Quan Shixiong's 100,000-strong revolt, taking Song two brutal years to quell." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "965 年北宋出兵仅 66 天灭后蜀，但王全斌纵兵劫掠引发全师雄之乱；赵匡胤因此严惩王全斌，并在之后攻南唐时三令五申严禁屠掠。", "en": "Song crushed Later Shu in 66 days (965), but Wang Quanbin's looting sparked Quan Shixiong's uprising—teaching Taizu to enforce strict discipline in the later Jiangnan campaign." },
+          "source": { "zh": "《续资治通鉴长编》卷六至卷八", "en": "Xu Zizhi Tongjian Changbian, Vols. 6–8" }
+        },
+        {
+          "kind": "disputed",
+          "text": { "zh": "《宋史》着重渲染孟昶“七宝溺器”等奢靡轶事，部分学者指出这是胜者为自身伐蜀提供合法性的叙事放大，忽略了孟昶早期“颁令箴”与三十年蜀地承平。", "en": "Song histories emphasize Meng Chang's rumored jeweled chamber pot to justify conquest, downplaying three decades of stable Sichuan rule." },
+          "source": { "zh": "《宋史·后蜀世家》vs 现代五代史研究（陶懋炳、张其凡等）", "en": "History of Song vs. modern Five Dynasties scholarship" }
+        },
+        {
+          "kind": "benno",
+          "date": "2026-12-01",
+          "text": { "zh": "听平后蜀与孟昶之死最大的感受：宋朝人写前朝的事大概率会失真，历史书里被定性成“荒淫亡国”的君主，换个切面看也有治理成绩。", "en": "Biggest takeaway from the Shu campaign: Song-authored records of conquered regimes almost certainly carry distortion—rulers labeled 'decadent' often have a much more complex record." }
+        }
+      ],
+      "figureIds": ["meng-chang", "quan-shixiong"]
+    },
+    {
+      "id": "jingnan-chu",
+      "laneId": "lingnan",
+      "name": { "zh": "荆南与马楚", "en": "Jingnan & Chu" },
+      "shortName": { "zh": "荆南 / 楚", "en": "Jingnan/Chu" },
+      "startYear": 907,
+      "endYear": 963,
+      "capital": { "zh": "江陵 / 长沙", "en": "Jiangling / Changsha" },
+      "founder": { "zh": "高季兴 / 马殷", "en": "Gao Jixing / Ma Yin" },
+      "tagline": {
+        "zh": "长江中游交通咽喉；963 年北宋“假途灭虢”一举拿下，劈开后蜀与南唐的联络通道。",
+        "en": "Middle-Yangtze choke point; Song's 963 'borrowed passage' maneuver cut Shu off from Jiangnan in one stroke."
+      },
+      "systemArchetype": {
+        "zh": "关键路由枢纽 · 拿下即割裂南方联盟",
+        "en": "Network Router Node · Capture Splits Southern Coalition"
+      },
+      "questions": [
+        {
+          "question": "di",
+          "status": "critical",
+          "summary": { "zh": "荆南仅三州之地，长期靠劫掠过往贡品求存（“高赖子”）；963 年宋军借道平湖南时顺手收编。", "en": "Tiny Jingnan survived on transit tolls until Song troops passing through to Hunan absorbed both states in 963." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "963 年“荆湖之役”是北宋“先南后北”统一战略的第一战，以极小代价打通入川与下江南的跳板。", "en": "The 963 Jinghu campaign was Northern Song's opening move in its 'South First' unification strategy, opening routes into both Sichuan and Jiangnan." },
+          "source": { "zh": "《续资治通鉴长编》卷四", "en": "Xu Zizhi Tongjian Changbian, Vol. 4" }
+        }
+      ],
+      "figureIds": ["zhao-kuangyin"]
+    },
+    {
+      "id": "southern-han",
+      "laneId": "lingnan",
+      "name": { "zh": "南汉", "en": "Southern Han" },
+      "shortName": { "zh": "南汉", "en": "S. Han" },
+      "startYear": 917,
+      "endYear": 971,
+      "capital": { "zh": "兴王府（广州）", "en": "Guangzhou" },
+      "founder": { "zh": "刘䶮", "en": "Liu Yan" },
+      "tagline": {
+        "zh": "偏居岭南、靠海外贸易富裕，后期重用宦官治政，971 年被宋将潘美平定。",
+        "en": "Rich from maritime trade in Lingnan but hollowed out by eunuch rule; conquered by Song in 971."
+      },
+      "systemArchetype": {
+        "zh": "外贸边缘节点 · 精英吸纳坍塌",
+        "en": "Maritime Edge Node · Elite Recruitment Breakdown"
+      },
+      "questions": [
+        {
+          "question": "ren",
+          "status": "critical",
+          "summary": { "zh": "后主刘鋹只信任宦官，甚至要求科举士人自宫方得重用，彻底切断正常精英通道。", "en": "Final ruler Liu Chang trusted only eunuchs, alienating officials and collapsing institutional loyalty." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "971 年宋将潘美用强弩破南汉象阵，平定岭南，广州重新接入中原王朝版图。", "en": "In 971, Song general Pan Mei broke Southern Han's war-elephant corps with crossbows, bringing Guangzhou under Song rule." },
+          "source": { "zh": "《续资治通鉴长编》卷十二", "en": "Xu Zizhi Tongjian Changbian, Vol. 12" }
+        }
+      ],
+      "figureIds": []
+    },
+    {
+      "id": "byzantium-macedonian",
+      "laneId": "world-sync",
+      "name": { "zh": "拜占庭马其顿复兴", "en": "Byzantine Macedonian Renaissance" },
+      "shortName": { "zh": "拜占庭复兴", "en": "Byzantium" },
+      "startYear": 867,
+      "endYear": 1056,
+      "sliceStartYear": 907,
+      "sliceEndYear": 1005,
+      "capital": { "zh": "君士坦丁堡", "en": "Constantinople" },
+      "founder": { "zh": "马其顿王朝（巴西尔二世等）", "en": "Macedonian Dynasty (Basil II)" },
+      "accent": "#60A5FA",
+      "tagline": {
+        "zh": "同期地中海最成熟的官僚帝国：军区制（Theme）像极了唐初府兵制，同样在土地兼并中挣扎。",
+        "en": "The Mediterranean's premier bureaucratic empire—its Theme military-farmer system echoed Tang militias and fought the same land-concentration battle."
+      },
+      "systemArchetype": {
+        "zh": "东地中海官僚帝国 · 小农兵源对抗大庄园兼并",
+        "en": "Bureaucratic Empire · Smallholder Militia vs. Magnates"
+      },
+      "questions": [
+        {
+          "question": "qian",
+          "status": "tension",
+          "summary": { "zh": "巴西尔二世严打贵族（Dynatoi）吞并小农土地以保住军区兵源与税基——与中国均田制困境如出一辙。", "en": "Basil II aggressively taxed magnates seizing peasant farms to preserve Theme tax-and-soldier bases—mirroring China's equal-field dilemma." }
+        },
+        {
+          "question": "wai",
+          "status": "stable",
+          "summary": { "zh": "988 年以联姻推动基辅罗斯受洗，将东斯拉夫世界纳入东正教文化圈。", "en": "Used diplomacy and marriage (988) to bring Kievan Rus into Orthodox Christianity." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "976–1025 年巴西尔二世在位期间与宋太宗、宋真宗完全同时代，拜占庭疆域达到查士丁尼之后顶峰。", "en": "Basil II (r. 976–1025), an exact contemporary of Song Taizong and Zhenzong, brought Byzantium to its post-Justinian territorial zenith." },
+          "source": { "zh": "奥斯特罗格尔斯基《拜占庭国家史》", "en": "Ostrogorsky, History of the Byzantine State" }
+        }
+      ],
+      "figureIds": []
+    },
+    {
+      "id": "hre-otto",
+      "laneId": "world-sync",
+      "name": { "zh": "神圣罗马帝国（奥托王朝）", "en": "Holy Roman Empire (Ottonian)" },
+      "shortName": { "zh": "神罗（奥托）", "en": "HRE (Otto I)" },
+      "startYear": 962,
+      "endYear": 1806,
+      "sliceStartYear": 962,
+      "sliceEndYear": 1005,
+      "capital": { "zh": "巡行王庭（马格德堡 / 亚琛）", "en": "Itinerant Court (Magdeburg / Aachen)" },
+      "founder": { "zh": "奥托一世（Otto I）", "en": "Otto I" },
+      "accent": "#38BDF8",
+      "tagline": {
+        "zh": "962 年加冕，仅比北宋建立晚 2 年——绝佳的东西方对照样本：双 CA 合法性与高度分权。",
+        "en": "Crowned in 962—just two years after Northern Song—offering a stark contrast in dual-CA legitimacy and feudal decentralization."
+      },
+      "systemArchetype": {
+        "zh": "双根证书联邦架构（教皇 × 皇帝 × 诸侯）",
+        "en": "Dual-CA Federated System (Papacy × Emperor × Princes)"
+      },
+      "questions": [
+        {
+          "question": "ming",
+          "status": "asymmetric",
+          "summary": { "zh": "皇帝须由罗马教皇加冕；奥托用帝国教会体系制衡世俗诸侯，却埋下百年后“叙任权之争”与 1077 卡诺莎之行。", "en": "Imperial coronation required the Pope; Otto relied on bishops to balance dukes, seeding the later Investiture Controversy." },
+          "analogy": { "zh": "两个 Root CA（教皇与皇帝）并存，谁也无法单方面吊销对方。", "en": "Two competing Root CAs (Pope and Emperor)—neither held unilateral authority." }
+        },
+        {
+          "question": "di",
+          "status": "tension",
+          "summary": { "zh": "没有固定首都，也没有北宋式的全国文官直管体系，皇帝靠巡行与诸侯封建契约维系。", "en": "No permanent capital or centralized prefects; governance relied on an itinerant court and feudal compacts." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "962 年 2 月 2 日东法兰克国王奥托一世在罗马由教皇约翰十二世加冕为皇帝，标志神圣罗马帝国正式确立。", "en": "On Feb 2, 962, Otto I was crowned emperor in Rome by Pope John XII, founding the Holy Roman Empire." },
+          "source": { "zh": "《剑桥中世纪史》第三卷", "en": "New Cambridge Medieval History, Vol. 3" }
+        },
+        {
+          "kind": "interp",
+          "text": { "zh": "960 北宋与 962 神罗几乎同时重启秩序，但路线截然相反：北宋彻底削平封建实现文官集权，神罗保留贵族、教会、自治城市多方博弈空间。", "en": "Northern Song (960) and the HRE (962) rebuilt order two years apart on opposite blueprints: Song eliminated regional autonomy via civil bureaucracy, while the HRE institutionalized multi-actor bargaining." }
+        }
+      ],
+      "figureIds": []
+    }
+  ],
+  "figures": [
+    {
+      "id": "zhu-wen",
+      "name": { "zh": "朱温", "en": "Zhu Wen" },
+      "courtesyOrTitle": { "zh": "后梁太祖 · 宣武节度使", "en": "Emperor Taizu of Later Liang" },
+      "laneId": "central-plains",
+      "regimeIds": ["later-liang"],
+      "birthYear": 852,
+      "deathYear": 912,
+      "peakStartYear": 904,
+      "peakEndYear": 912,
+      "role": { "zh": "黄巢降将 → 篡唐建梁者", "en": "Ex-Rebel General → Tang Usurper" },
+      "oneLiner": {
+        "zh": "亲手终结唐朝和中古世家门阀，把帝国正式推入赤裸武力换朝的五代周期。",
+        "en": "Ended the Tang and medieval aristocratic clans alike, inaugurating raw military-coup rule."
+      },
+      "questionTags": ["ming", "bing", "chuan"],
+      "decisions": [
+        {
+          "year": 905,
+          "title": { "zh": "白马驿之祸", "en": "White Horse Station Purge" },
+          "constraint": { "zh": "出身草莽，遭唐室旧贵族与清流官僚轻视阻挠篡位。", "en": "Lowborn warlord resisted by Tang aristocratic bureaucrats." },
+          "choice": { "zh": "一次杀尽三十余名唐末高门士族，投尸黄河。", "en": "Executed over thirty top aristocratic officials and dumped them into the Yellow River." },
+          "tradeoff": { "zh": "扫清篡唐阻力，客观上加速门阀时代终结，却让后梁失去文官合法性背书。", "en": "Cleared his path to the throne and hastened the death of aristocratic politics, but left Liang bereft of moral legitimacy." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "从黄巢起义军归降唐廷后坐大为宣武节度使，907 年建后梁，912 年死于次子朱友珪政变。", "en": "Defected from Huang Chao's rebels to become a dominant Tang warlord, founded Later Liang in 907, and was assassinated by his son in 912." },
+          "source": { "zh": "《资治通鉴》卷二百六十六、二百六十八", "en": "Zizhi Tongjian, Vols. 266 & 268" }
+        }
+      ]
+    },
+    {
+      "id": "yelu-abaoji",
+      "name": { "zh": "耶律阿保机", "en": "Yelü Abaoji" },
+      "courtesyOrTitle": { "zh": "辽太祖", "en": "Emperor Taizu of Liao" },
+      "laneId": "northern-steppe",
+      "regimeIds": ["liao"],
+      "birthYear": 872,
+      "deathYear": 926,
+      "peakStartYear": 907,
+      "peakEndYear": 926,
+      "role": { "zh": "契丹帝国缔造者", "en": "Founder of the Khitan Empire" },
+      "oneLiner": {
+        "zh": "打破契丹三年轮选可汗旧制，用汉人谋士与创制契丹文把草原联盟升级成制度化帝国。",
+        "en": "Ended rotating tribal leadership and partnered with Han advisors to turn a steppe confederation into a durable state."
+      },
+      "questionTags": ["ming", "di", "chuan", "ren"],
+      "decisions": [
+        {
+          "year": 916,
+          "title": { "zh": "称帝建元与任用汉臣韩延徽", "en": "Imperial Title & Dual Governance" },
+          "constraint": { "zh": "草原传统部落选举制易分裂，且缺乏统治农耕汉民的财政工具。", "en": "Tribal elections caused instability and couldn't tax sedentary towns." },
+          "choice": { "zh": "仿中原称帝确立世袭，筑汉城、造契丹大字，开启“因俗而治”雏形。", "en": "Adopted hereditary emperorship, built walled towns for Han settlers, created Khitan script, and pioneered dual administration." },
+          "tradeoff": { "zh": "引发弟兄多次叛乱（诸弟之乱），但彻底改变草原帝国“兴也勃亡也忽”的短命魔咒。", "en": "Sparked fierce revolts by his brothers, yet broke the steppe curse of short-lived confederations." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "907 年统一契丹八部，916 年称大圣大明天皇帝、建元神册，926 年灭渤海国。", "en": "Unified the Khitan tribes in 907, proclaimed emperor in 916, and conquered Bohai in 926." },
+          "source": { "zh": "《辽史》卷一至卷二", "en": "History of Liao, Vols. 1–2" }
+        }
+      ]
+    },
+    {
+      "id": "feng-dao",
+      "name": { "zh": "冯道", "en": "Feng Dao" },
+      "courtesyOrTitle": { "zh": "长乐老 · 历仕五朝十一帝宰相", "en": "Grand Chancellor across Five Dynasties" },
+      "laneId": "central-plains",
+      "regimeIds": ["later-tang", "later-jin", "later-han", "later-zhou"],
+      "birthYear": 882,
+      "deathYear": 954,
+      "peakStartYear": 927,
+      "peakEndYear": 954,
+      "role": { "zh": "五代官僚系统“常驻守护进程”", "en": "Bureaucratic Continuity Daemon across 5 Regimes" },
+      "oneLiner": {
+        "zh": "皇帝像走马灯一样换，他作为职业宰相坚持二十余年不离岗，并在乱世主持雕版印行《九经》。",
+        "en": "Served continuously as chief minister while emperors cycled rapidly—preserving civil administration and printing the Nine Classics."
+      },
+      "questionTags": ["ming", "ren", "di"],
+      "decisions": [
+        {
+          "year": 947,
+          "title": { "zh": "面对契丹灭晋不殉节，劝耶律德光救百姓", "en": "Serving under Khitan Occupation to Protect Civilians" },
+          "constraint": { "zh": "契丹大军占领开封，中原面临大规模屠杀与失序。", "en": "Khitan troops occupied Kaifeng amid threat of mass slaughter." },
+          "choice": { "zh": "出面应付耶律德光，以“此时佛出救不得，唯皇帝救得”劝阻暴行，并在各朝续任文官中枢。", "en": "Engaged Emperor Taizong of Liao directly to restrain violence and kept civil tax/legal bureaucracy running." },
+          "tradeoff": { "zh": "当时士民普遍敬重其稳健务实，但进入宋代后被欧阳修、司马光痛骂为“无廉耻”的反面典型。", "en": "Respected by contemporaries for pragmatism, yet savaged by Song moralists (Ouyang Xiu, Sima Guang) as shameless." }
+        }
+      ],
+      "historiographyWarning": {
+        "zh": "经典史料立场反转样本：五代人普遍称赞冯道“宽厚保民”，但北宋为彻底终结兵变改朝，刻意抬高“忠君不事二主”伦理，欧阳修《新五代史》将其钉上耻辱柱。读史必须分辨“当时人的约束”与“后世修史者的政治需求”。",
+        "en": "Textbook historiography reversal: contemporaries praised Feng Dao for saving lives and printing classics, but Song historians (Ouyang Xiu, Sima Guang) demonized him to enforce absolute dynastic loyalty."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "后唐长兴三年（932）起，冯道倡议并推动官府雕版印刷《九经》，历时二十二年完成，极大降低知识复制成本。", "en": "From 932, Feng Dao championed the 22-year state woodblock printing of the Nine Confucian Classics, slashing the cost of knowledge reproduction." },
+          "source": { "zh": "《旧五代史·冯道传》", "en": "Old History of the Five Dynasties, Bio. of Feng Dao" }
+        },
+        {
+          "kind": "disputed",
+          "text": { "zh": "《旧五代史》仍肯定冯道循谨务实，《新五代史》与《资治通鉴》则全盘否定其气节；近现代史学家（如陈寅恪、李贽早年已翻案）多主张放回五代乱世语境重新评价。", "en": "The Old History rated him favorably while the New History condemned him; modern historians stress evaluating him within 10th-century realities rather than Neo-Confucian hindsight." },
+          "source": { "zh": "《旧五代史》vs 欧阳修《新五代史·冯道传》", "en": "Old vs. New History of the Five Dynasties" }
+        }
+      ]
+    },
+    {
+      "id": "shi-jingtang",
+      "name": { "zh": "石敬瑭", "en": "Shi Jingtang" },
+      "courtesyOrTitle": { "zh": "后晋高祖 · 河东节度使", "en": "Emperor Gaozu of Later Jin" },
+      "laneId": "central-plains",
+      "regimeIds": ["later-tang", "later-jin"],
+      "birthYear": 892,
+      "deathYear": 942,
+      "peakStartYear": 936,
+      "peakEndYear": 942,
+      "role": { "zh": "割让燕云十六州的交易者", "en": "Architect of the Yanyun Cession" },
+      "oneLiner": {
+        "zh": "为赢下一场地方节度使对抗朝廷的内战，把长城防线永久质押给了北方强邻。",
+        "en": "Pawned the Great Wall's strategic passes to a foreign power to win a domestic succession war."
+      },
+      "questionTags": ["wai", "ming", "di"],
+      "decisions": [
+        {
+          "year": 936,
+          "title": { "zh": "向契丹借兵并割燕云十六州", "en": "Ceding Yanyun Sixteen Prefectures to Liao" },
+          "constraint": { "zh": "后唐末帝李从珂调动其河东防区，石敬瑭面临削藩必死之局，但自身兵力不敌朝廷。", "en": "Faced imminent removal by Later Tang's emperor without sufficient troops to survive alone." },
+          "choice": { "zh": "向小自己十岁的耶律德光称父皇帝，割让幽蓟等十六州及岁输帛三十万匹换契丹铁骑南下。", "en": "Accepted vassalage to the younger Khitan emperor and ceded 16 frontier prefectures plus annual silk." },
+          "tradeoff": { "zh": "短期成功登基，却直接改变了此后四百余年东亚地缘格局，北宋终其一朝无法收复燕云。", "en": "Won the throne immediately, but permanently crippled North China's defense for over four centuries." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "燕云十六州囊括太行山与燕山长城关隘，失去此线后，契丹骑兵从幽州南下开封几无高山天险可阻。", "en": "Yanyun contained the mountain passes of the Great Wall; without them, Khitan cavalry faced open flatland straight to Kaifeng." },
+          "source": { "zh": "《资治通鉴》卷二百八十", "en": "Zizhi Tongjian, Vol. 280" }
+        }
+      ]
+    },
+    {
+      "id": "guo-wei",
+      "name": { "zh": "郭威", "en": "Guo Wei" },
+      "courtesyOrTitle": { "zh": "后周太祖", "en": "Emperor Taizu of Later Zhou" },
+      "laneId": "central-plains",
+      "regimeIds": ["later-han", "later-zhou"],
+      "birthYear": 904,
+      "deathYear": 954,
+      "peakStartYear": 950,
+      "peakEndYear": 954,
+      "role": { "zh": "从骄兵黄旗加身走向清简治国的过渡者", "en": "From Barracks Coup to Frugality Reformer" },
+      "oneLiner": {
+        "zh": "澶州黄旗加身是十年后赵匡胤陈桥兵变的直接剧本，但执政后却以节俭爱民开启五代转机。",
+        "en": "His 951 yellow-banner mutiny was the exact template for Chenqiao—yet his frugal rule began pulling North China out of chaos."
+      },
+      "questionTags": ["bing", "qian", "chuan"],
+      "decisions": [
+        {
+          "year": 951,
+          "title": { "zh": "澶州兵变与废除营田苛政", "en": "Chanzhou Coup & Tax Relief" },
+          "constraint": { "zh": "全家已被后汉隐帝诛杀，手下士卒又渴望拥立发财。", "en": "His entire family was executed by the Later Han emperor while his troops clamored for a coup." },
+          "choice": { "zh": "借“黄旗加身”回师建后周；即位后反而严控宫廷开支、废除残酷营田税、放归官田给农民。", "en": "Accepted the yellow banner to found Later Zhou, then cut court waste and returned state farms to peasants." },
+          "tradeoff": { "zh": "开启中原复苏，因亲子尽数被屠，只能传位内侄兼养子柴荣。", "en": "Sparked economic recovery; with all biological sons murdered, he passed the throne to adopted son Chai Rong." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "951 年郭威北征契丹至澶州时，军士撕黄旗披其身呼万岁；这几乎被 960 年的赵匡胤原样复刻。", "en": "In 951 at Chanzhou, troops draped a yellow banner over Guo Wei—a script nearly replicated word-for-word by Zhao Kuangyin in 960." },
+          "source": { "zh": "《资治通鉴》卷二百八十九", "en": "Zizhi Tongjian, Vol. 289" }
+        }
+      ]
+    },
+    {
+      "id": "meng-chang",
+      "name": { "zh": "孟昶", "en": "Meng Chang" },
+      "courtesyOrTitle": { "zh": "后蜀后主 · 秦国公", "en": "Last Emperor of Later Shu" },
+      "laneId": "bashu",
+      "regimeIds": ["later-shu"],
+      "birthYear": 919,
+      "deathYear": 965,
+      "peakStartYear": 934,
+      "peakEndYear": 965,
+      "role": { "zh": "守成三十年的巴蜀君主", "en": "30-Year Ruler of Peaceful Sichuan" },
+      "oneLiner": {
+        "zh": "写下被宋太宗拿去当座右铭的《戒石铭》，却在降宋封秦国公七日后暴卒开封。",
+        "en": "Authored the civic ethics maxim later adopted by Song courts, yet died mysteriously seven days after surrendering in Kaifeng."
+      },
+      "questionTags": ["ming", "qian", "wai"],
+      "decisions": [
+        {
+          "year": 965,
+          "title": { "zh": "66 天内开城降宋以保成都", "en": "Surrendering Chengdu to Spare the City" },
+          "constraint": { "zh": "剑门天险失守，后蜀精锐溃散，顽抗将致成都屠城。", "en": "Jianmen Pass fell and Shu field armies collapsed; resistance meant sack of Chengdu." },
+          "choice": { "zh": "迅速奉表降宋，率宗室举家北迁开封。", "en": "Surrendered promptly and traveled north to Kaifeng with his household." },
+          "tradeoff": { "zh": "避免了城破屠戮，但本人抵达开封受封七日即暴卒；宋军入蜀后的劫掠仍酿成全师雄大乱。", "en": "Spared Chengdu a siege, yet died seven days after arriving in Kaifeng—while Song looting still ignited a massive revolt." }
+        }
+      ],
+      "historiographyWarning": {
+        "zh": "胜者叙事滤镜：宋人记述突出其“七宝溺器”与花蕊夫人，却很少强调孟昶亲撰《颁令箴》（“尔俸尔禄，民膏民脂，下民易虐，上天难欺”）后来被宋太宗缩编刻在全宋州县衙门前；且其降宋七日暴卒与母亲李太后绝食殉国，在史学界长期存疑。",
+        "en": "Victor-bias alert: Song chronicles spotlighted luxury anecdotes while glossing over the fact that Meng Chang wrote the famous anti-corruption 'Admonition Stone' later engraved outside every Song county office; his sudden death seven days after arriving in Kaifeng remains debated."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "孟昶 934 年继位治蜀 31 年，965 年正月降宋，六月抵开封受封秦国公，七日后去世，年四十七。", "en": "Meng Chang ruled Later Shu for 31 years, surrendered in early 965, received a dukedom in Kaifeng, and died seven days later at age 47." },
+          "source": { "zh": "《续资治通鉴长编》卷六", "en": "Xu Zizhi Tongjian Changbian, Vol. 6" }
+        },
+        {
+          "kind": "disputed",
+          "text": { "zh": "孟昶究竟是惊忧病逝还是遭宋廷暗中除掉，正史称病卒，后世多疑其死于政治防范（类似十三年后李煜之死）。", "en": "Official annals record natural illness, yet historians long suspected quiet elimination to neutralize a popular deposed ruler." },
+          "source": { "zh": "《宋史·后蜀世家》及后世考辩", "en": "History of Song & later historiography" }
+        },
+        {
+          "kind": "benno",
+          "date": "2026-12-01",
+          "text": { "zh": "不能片面形容一个人的好坏：孟昶在宋人笔下成了享乐昏君，但他写得出“民膏民脂”，治蜀三十年没乱，亡国后蜀人还因怀念旧治配合全师雄造反。", "en": "You can't flatten rulers into cartoon labels: Song writers cast Meng Chang as decadent, yet he authored the 'people's fat and marrow' maxim and kept Sichuan peaceful for 30 years." }
+        }
+      ]
+    },
+    {
+      "id": "chai-rong",
+      "name": { "zh": "柴荣", "en": "Chai Rong" },
+      "courtesyOrTitle": { "zh": "后周世宗 · 五代第一明君", "en": "Emperor Shizong of Later Zhou" },
+      "laneId": "central-plains",
+      "regimeIds": ["later-zhou"],
+      "birthYear": 921,
+      "deathYear": 959,
+      "peakStartYear": 954,
+      "peakEndYear": 959,
+      "role": { "zh": "大一统蓝图的真正起草者", "en": "True Blueprint Architect of Reunification" },
+      "oneLiner": {
+        "zh": "以“十年开拓天下、十年养百姓、十年致太平”为愿景，高平整军、三征南唐、北伐三关，39 岁骤逝把成果留给了赵匡胤。",
+        "en": "Rebuilt the army at Gaoping, crippled Southern Tang, and pushed north toward Yanyun—only to die at 39, leaving the finish line to Zhao Kuangyin."
+      },
+      "questionTags": ["bing", "qian", "wai", "chuan"],
+      "decisions": [
+        {
+          "year": 954,
+          "title": { "zh": "高平之战斩逃将、重整禁军", "en": "Gaoping Battle & Palace Corps Overhaul" },
+          "constraint": { "zh": "刚即位北汉联辽南犯，战场上樊爱能等骄兵悍将临阵逃跑，五代军纪溃烂已久。", "en": "Northern Han and Liao invaded right after his accession; spoiled generals fled mid-battle." },
+          "choice": { "zh": "亲冒矢石反败为胜，战后一口气斩杀七十余名溃逃将领，重组精锐殿前军并提拔赵匡胤。", "en": "Led the countercharge personally, executed over 70 deserting officers, and built the elite Palace Corps under Zhao Kuangyin." },
+          "tradeoff": { "zh": "锻造出五代最强常备军，但禁军指挥权高度集中——一旦自己早逝，幼主根本压不住殿前都点检。", "en": "Forged the era's finest army—yet concentrating command in one Palace Corps post made a coup effortless once he died young." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "959 年柴荣亲征契丹，四十二天连收瀛、莫、易三州及益津、瓦桥、淤口三关，正欲进取幽州时突染重病班师，回开封不久即逝。", "en": "In 959, Chai Rong recovered three prefectures and three strategic passes from Liao in 42 days before sudden illness forced a retreat and killed him at 39." },
+          "source": { "zh": "《资治通鉴》卷二百九十四", "en": "Zizhi Tongjian, Vol. 294" }
+        },
+        {
+          "kind": "fact",
+          "text": { "zh": "北伐途中见木牌写“点检作天子”，柴荣撤换妹夫张永德，改以心腹赵匡胤任殿前都点检。", "en": "After finding a wooden tablet inscribed 'The Inspector shall become Emperor,' Chai Rong replaced Zhang Yongde with his trusted aide Zhao Kuangyin." },
+          "source": { "zh": "《续资治通鉴长编》卷一", "en": "Xu Zizhi Tongjian Changbian, Vol. 1" }
+        }
+      ]
+    },
+    {
+      "id": "zhao-pu",
+      "name": { "zh": "赵普", "en": "Zhao Pu" },
+      "courtesyOrTitle": { "zh": "宋初宰相 · 制度总架构师", "en": "Chief Architect of Early Song Institutions" },
+      "laneId": "central-plains",
+      "regimeIds": ["northern-song"],
+      "birthYear": 922,
+      "deathYear": 992,
+      "peakStartYear": 960,
+      "peakEndYear": 989,
+      "role": { "zh": "陈桥策士与宋初分权设计师", "en": "Chenqiao Strategist & Separation-of-Powers Designer" },
+      "oneLiner": {
+        "zh": "一句“稍夺其权，制其钱谷，收其精兵”切中唐末五代两百年病根，给北宋写了三百年底层宪法。",
+        "en": "Diagnosed 200 years of warlordism in twelve characters and wrote the institutional OS of the Song Dynasty."
+      },
+      "questionTags": ["bing", "di", "qian", "chuan"],
+      "decisions": [
+        {
+          "year": 961,
+          "title": { "zh": "雪夜定策与十二字削藩总纲", "en": "12-Character Blueprint & 'South First' Strategy" },
+          "constraint": { "zh": "宋初天下未一、藩镇犹存，硬削会重演汉七国或五代兵变，不削则赵宋步后周后尘。", "en": "Hard purges risked mutiny; inaction meant another barracks coup." },
+          "choice": { "zh": "提出从权、钱、兵三路和平收归中央，并确立“先南后北”逐个消化富庶南方再图北汉。", "en": "Proposed peacefully stripping warlords' authority, cash, and elite troops, while conquering rich southern states before confronting the north." },
+          "tradeoff": { "zh": "彻底治愈内乱病灶，但过度拆权和“半部论语治天下”的文官主导传统长期削弱军事弹性。", "en": "Permanently cured internal warlordism while locking in administrative bloat and military caution." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "赵普历事太祖、太宗两朝三度拜相；976 年太宗继位后，赵普拿出“金匮之盟”文书为兄终弟及提供合法性背书。", "en": "Zhao Pu served thrice as chancellor under both Taizu and Taizong, later producing the 'Golden Casket Pledge' to validate Taizong's succession." },
+          "source": { "zh": "《宋史·赵普传》", "en": "History of Song, Bio. of Zhao Pu" }
+        }
+      ]
+    },
+    {
+      "id": "quan-shixiong",
+      "name": { "zh": "全师雄", "en": "Quan Shixiong" },
+      "courtesyOrTitle": { "zh": "后蜀旧将 · 兴蜀大王", "en": "Leader of the 965 Shu Uprising" },
+      "laneId": "bashu",
+      "regimeIds": ["later-shu"],
+      "birthYear": 925,
+      "birthApproximate": true,
+      "deathYear": 966,
+      "peakStartYear": 965,
+      "peakEndYear": 966,
+      "role": { "zh": "迫反型蜀军起义领袖", "en": "Reluctant Leader of the Sichuan Rebellion" },
+      "oneLiner": {
+        "zh": "本来已经归降北宋，被王全斌的劫掠与猜忌逼成十万蜀兵共主，给赵匡胤上了一堂最痛的“征服≠治理”课。",
+        "en": "An already-surrendered Shu officer pushed into leading 100,000 rebels by Song looting—teaching Taizu that conquest is not governance."
+      },
+      "questionTags": ["di", "bing", "qian"],
+      "decisions": [
+        {
+          "year": 965,
+          "title": { "zh": "起兵反宋，席卷蜀中十六州", "en": "Leading the Sixteen-Prefecture Sichuan Revolt" },
+          "constraint": { "zh": "宋将王全斌贪财纵暴、克扣蜀降兵遣散费，还放言将尽杀蜀兵。", "en": "Song commander Wang Quanbin looted Chengdu, embezzled demobilization pay, and threatened mass executions." },
+          "choice": { "zh": "率愤懑的蜀中旧兵与百姓揭竿而起，一度攻克十余州、围困成都。", "en": "Rallied furious soldiers and locals to seize over a dozen prefectures and besiege Chengdu." },
+          "tradeoff": { "zh": "起义最终在 966 年底遭宋军惨烈镇压（全师雄病逝军中），但迫使赵匡胤彻底整肃灭国军纪。", "en": "Crushed brutally by late 966, yet forced Taizu to punish victorious generals and enforce strict non-looting rules thereafter." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "全师雄之乱爆发于灭蜀当年（965 年三月），波及两川二十七州中的十六州，耗费北宋近两年方才平息。", "en": "Breaking out just months after the 965 conquest, Quan Shixiong's uprising swept 16 of 27 Sichuan prefectures and took nearly two years to suppress." },
+          "source": { "zh": "《续资治通鉴长编》卷六至卷七", "en": "Xu Zizhi Tongjian Changbian, Vols. 6–7" }
+        },
+        {
+          "kind": "benno",
+          "date": "2026-12-01",
+          "text": { "zh": "灭蜀只花了 66 天，平定全师雄之乱却花了两年——打下来只是部署上线，接管治理和约束执行层才是真难题。", "en": "Conquering Shu took 66 days; quelling the post-conquest revolt took two years. Military deployment is easy compared to disciplining execution and governing." }
+        }
+      ]
+    },
+    {
+      "id": "zhao-kuangyin",
+      "name": { "zh": "赵匡胤", "en": "Zhao Kuangyin" },
+      "courtesyOrTitle": { "zh": "宋太祖 · 殿前都点检", "en": "Emperor Taizu of Song" },
+      "laneId": "central-plains",
+      "regimeIds": ["later-zhou", "northern-song"],
+      "birthYear": 927,
+      "deathYear": 976,
+      "peakStartYear": 960,
+      "peakEndYear": 976,
+      "role": { "zh": "北宋开国皇帝 · 五代乱局终结者", "en": "Founder of Northern Song · Warlord-Era Terminator" },
+      "oneLiner": {
+        "zh": "靠兵变上台却用和平赎买与制度拆权永久锁死兵变通道，劝武将多读书、立誓不杀大臣，却在 50 岁“烛影斧声”中骤逝。",
+        "en": "Seized power via coup yet permanently closed the coup vector through peaceful buyouts, institutional isolation, and literary governance—before dying mysteriously at 49."
+      },
+      "questionTags": ["ming", "qian", "bing", "di", "ren", "chuan", "wai"],
+      "decisions": [
+        {
+          "year": 960,
+          "title": { "zh": "陈桥兵变与“不血刃”禅让", "en": "Chenqiao Mutiny & Bloodless Transfer" },
+          "constraint": { "zh": "柴荣猝逝、幼帝七岁，禁军骄将蠢蠢欲动，自己手握殿前司兵权已被朝廷猜忌。", "en": "With a 7-year-old emperor on the throne, his own elite guards were restless and court suspicion mounted." },
+          "choice": { "zh": "陈桥黄袍加身回师开封，严令不许惊扰后周太后幼主、不许劫掠京城，优待柴氏。", "en": "Accepted the yellow robe at Chenqiao while strictly forbidding looting and granting lifelong honors to the deposed Chai family." },
+          "tradeoff": { "zh": "以极低社会撕裂度完成权力交接，树立了比五代温和得多的政治基调。", "en": "Achieved a remarkably bloodless regime swap, setting a far more humane political tone than the Five Dynasties." }
+        },
+        {
+          "year": 961,
+          "title": { "zh": "杯酒释兵权 + 劝武将读书", "en": "Cup-of-Wine Buyout & Urging Generals to Read" },
+          "constraint": { "zh": "帮自己黄袍加身的石守信等禁军宿将，随时可能被部下再次“黄袍加身”。", "en": "The very generals who elevated him could easily be pressured by their own troops into another coup." },
+          "choice": { "zh": "用田宅财富和联姻置换兵权，同时拆解枢密院与三衙，反复劝说武将“多读书”、改用文官治理州郡。", "en": "Traded military commands for estates and marriage alliances, split command structures, and urged generals to read while staffing prefectures with civil officials." },
+          "tradeoff": { "zh": "永久终结中原 200 年军阀循环、避免兔死狗烹惨剧；代价是军队战斗力下降与财政养兵包袱加重。", "en": "Permanently ended 200 years of warlordism without bloody purges, at the cost of weakened battlefield punch and rising payrolls." }
+        },
+        {
+          "year": 965,
+          "title": { "zh": "严惩平蜀功臣王全斌，确立军纪红线", "en": "Disciplining Victorious General Wang Quanbin" },
+          "constraint": { "zh": "灭后蜀功臣纵兵劫掠引发全师雄叛乱，面临“保功臣面子还是保治理底线”的抉择。", "en": "His victorious general's looting sparked a province-wide rebellion in Sichuan." },
+          "choice": { "zh": "剥夺王全斌等将领高官厚禄贬谪惩戒，此后伐南唐严令曹彬不得妄杀一人。", "en": "Stripped and demoted Wang Quanbin, then ordered Cao Bin to conquer Southern Tang without massacre." },
+          "tradeoff": { "zh": "赢得江南士民归心（直接促成吴越纳土），但战将威望进一步被文官与皇权压制。", "en": "Won southern hearts and greased Wuyue's peaceful submission, while further constraining generals' autonomy." }
+        }
+      ],
+      "historiographyWarning": {
+        "zh": "两大争议点：①“杯酒释兵权”在《续资治通鉴长编》中像一顿饭解决的问题，但不少学者考证它更可能是 961–969 年间分批推进的渐进重组；② 976 年“烛影斧声”之夜太祖暴卒，太宗次日即位且未传给已成年的太祖皇子，至今无定论。",
+        "en": "Two key debates: (1) 'Cup of Wine' was likely a multi-year gradual restructuring (961–969) rather than a single banquet; (2) Taizu's sudden 976 death ('Candle Shadows & Axe Sounds') followed immediately by his brother's accession remains an unsolved mystery."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "赵匡胤在位十六年（960–976），先后平定荆湖、后蜀、南汉、南唐，确立文官政治、扩大科举殿试、藏“封桩库”图赎燕云。", "en": "In 16 years (960–976), Taizu unified most of South China, institutionalized civil rule and palace exams, and saved a dedicated treasury ('Fengzhuangku') aimed at redeeming Yanyun." },
+          "source": { "zh": "《宋史·太祖本纪》《续资治通鉴长编》", "en": "History of Song, Annals of Taizu" }
+        },
+        {
+          "kind": "disputed",
+          "text": { "zh": "“杯酒释兵权”具体场景最早详载于司马光《涑水记闻》，宋初实录未见完整宴席对话，学界普遍认可“和平赎买收兵权”的事实，但对单次酒局细节持保留态度。", "en": "While the peaceful buyout of generals is undisputed, the iconic single-banquet dialogue comes from Sima Guang's later anecdotes rather than early court diaries." },
+          "source": { "zh": "司马光《涑水记闻》与徐规、王育济等现代考证", "en": "Sima Guang's Sushui Jiwen & modern Song scholarship" }
+        },
+        {
+          "kind": "benno",
+          "date": "2026-12-01",
+          "text": { "zh": "用七道题完整拆了赵匡胤：名（不杀柴氏和功臣）、钱（转运使收财）、兵（枢密院/三衙分权+劝武将读书）、地（知州通判）、人（扩科举）、外（留封桩库）几乎题题高分，唯独“传”在 976 年出意外直接改写了后面百年走势。", "en": "Scoring Zhao Kuangyin on the 7 Questions: near-top marks on Legitimacy, Fiscal, Military isolation, Center-Local, and Talent—only Succession broke down in 976, reshaping the next century." }
+        }
+      ]
+    },
+    {
+      "id": "qian-chu",
+      "name": { "zh": "钱俶", "en": "Qian Chu" },
+      "courtesyOrTitle": { "zh": "吴越忠懿王", "en": "Last King of Wuyue" },
+      "laneId": "jiangnan",
+      "regimeIds": ["wuyue"],
+      "birthYear": 929,
+      "deathYear": 988,
+      "peakStartYear": 948,
+      "peakEndYear": 978,
+      "role": { "zh": "纳土归宋的务实君主", "en": "Pragmatic King of Wuyue" },
+      "oneLiner": {
+        "zh": "在北宋统一势不可挡的约束下，用一张降表保住苏杭百年免于战火与钱氏千年香火。",
+        "en": "Recognizing Song unification was irreversible, chose voluntary submission to keep Suzhou and Hangzhou intact."
+      },
+      "questionTags": ["wai", "di", "qian"],
+      "decisions": [
+        {
+          "year": 978,
+          "title": { "zh": "主动上表纳土归宋", "en": "Voluntary Transfer of Wuyue to Song" },
+          "constraint": { "zh": "975 年南唐已灭，吴越完全暴露在北宋大军包围中，硬抗必毁两浙经济。", "en": "After Southern Tang fell in 975, Wuyue stood surrounded with zero realistic chance of survival." },
+          "choice": { "zh": "遵循祖父钱镠“如遇真主，宜速归附”遗训，亲赴开封献十三州图籍。", "en": "Followed grandfather Qian Liu's pragmatic maxim and personally presented Wuyue's registries in Kaifeng." },
+          "tradeoff": { "zh": "放弃王位，但换来江浙免于战乱、直接成为后来两宋最富庶的财赋心脏。", "en": "Gave up a crown, yet preserved Jiangnan's prosperity to become the economic engine of China." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "976 年钱俶入朝时宋太祖曾不顾群臣劝阻放其归国，并赠以黄袱密封（内全是群臣请留钱俶的奏章），彻底打消钱氏疑虑，为两年后纳土埋下伏笔。", "en": "In 976, Taizu let Qian Chu return home despite ministers urging his detention—even gifting him the sealed petitions calling for his arrest—building the trust behind 978's surrender." },
+          "source": { "zh": "《续资治通鉴长编》卷十七、卷十九", "en": "Xu Zizhi Tongjian Changbian, Vols. 17 & 19" }
+        }
+      ]
+    },
+    {
+      "id": "li-yu",
+      "name": { "zh": "李煜", "en": "Li Yu" },
+      "courtesyOrTitle": { "zh": "南唐后主 · 词帝", "en": "Last Ruler of Southern Tang · Poet-King" },
+      "laneId": "jiangnan",
+      "regimeIds": ["wu-southern-tang"],
+      "birthYear": 937,
+      "deathYear": 978,
+      "peakStartYear": 961,
+      "peakEndYear": 975,
+      "role": { "zh": "困在死局里的文艺国主", "en": "Poet-Ruler Trapped in a Structural Checkmate" },
+      "oneLiner": {
+        "zh": "接手的是已丢掉江北屏障的残局：无论多勤政也挡不住中原大一统，却在亡国后写出了千古绝唱。",
+        "en": "Inherited a state already stripped of its Yangtze buffer—unwinnable geopolitically, immortalized by poetry written in captivity."
+      },
+      "questionTags": ["wai", "ming"],
+      "decisions": [
+        {
+          "year": 974,
+          "title": { "zh": "称病拒赴开封入朝，被迫迎战北宋", "en": "Refusing Summons to Kaifeng & Defending Nanjing" },
+          "constraint": { "zh": "赵匡胤召其入朝实为逼降；去则立刻失国，不去则宋军借口南下。", "en": "Taizu's summons meant immediate abdication; refusal meant invasion." },
+          "choice": { "zh": "抱侥幸心理拒朝并苦守金陵一年，最终城破出降。", "en": "Refused the summons and held Nanjing for a year before surrendering." },
+          "tradeoff": { "zh": "相比吴越钱俶，江宁承受了一年围城战损，本人沦为“违命侯”幽居开封。", "en": "Incurred a year-long siege compared to Wuyue's peaceful exit, ending his days under house arrest in Kaifeng." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "974 年宋军浮桥渡江，975 年十一月攻克金陵；赵匡胤名言“卧榻之侧，岂容他人鼾睡”正是对南唐使臣徐铉所说。", "en": "Song forces bridged the Yangtze in 974 and took Nanjing in late 975; Taizu's famous line 'How could I let another snore beside my bed?' was addressed to Li Yu's envoy Xu Xuan." },
+          "source": { "zh": "《续资治通鉴长编》卷十五", "en": "Xu Zizhi Tongjian Changbian, Vol. 15" }
+        }
+      ]
+    },
+    {
+      "id": "zhao-guangyi",
+      "name": { "zh": "赵光义", "en": "Zhao Guangyi" },
+      "courtesyOrTitle": { "zh": "宋太宗 · 晋王", "en": "Emperor Taizong of Song" },
+      "laneId": "central-plains",
+      "regimeIds": ["northern-song"],
+      "birthYear": 939,
+      "deathYear": 997,
+      "peakStartYear": 976,
+      "peakEndYear": 997,
+      "role": { "zh": "北宋第二帝 · 守内虚外定型者", "en": "Second Song Emperor · Architect of Defensive Posture" },
+      "oneLiner": {
+        "zh": "继位合法性自带阴影，急于拿燕云立威却两度北伐惨败，从此把“将从中御”和重文抑武彻底钉死。",
+        "en": "Haunted by succession doubts, rushed two disastrous northern campaigns to prove himself—then locked Song into micromanaged defensive rule."
+      },
+      "questionTags": ["chuan", "bing", "wai", "ren"],
+      "decisions": [
+        {
+          "year": 979,
+          "title": { "zh": "灭北汉后不休整，强行直扑幽州（高粱河之战）", "en": "Overextending Straight into Youzhou (Gaoliang River)" },
+          "constraint": { "zh": "976 兄终弟及合法性受质疑，急需超过太祖的功业（收复燕云）；但灭北汉后士卒已疲、赏赐未发。", "en": "Needed a prestige victory to quiet succession doubts, yet troops were exhausted and unpaid after taking Taiyuan." },
+          "choice": { "zh": "违背将领休整建议，率疲师直逼幽州，遭辽将耶律休哥、耶律斜轸反包围大败，中箭乘驴车逃命。", "en": "Ignored generals' warnings and marched straight on Beijing, suffering a devastating rout and fleeing wounded in a donkey cart." },
+          "tradeoff": { "zh": "彻底丧失战略主动；此后更加猜忌武将、发明“阵图遥控”，986 雍熙再败后北宋对辽转为百年守势。", "en": "Lost strategic initiative permanently; deepened distrust of generals and entrenched remote battle-plan micromanagement." }
+        },
+        {
+          "year": 977,
+          "title": { "zh": "大幅扩招进士，重塑文官帝国", "en": "Massive Expansion of Civil Service Exams" },
+          "constraint": { "zh": "太祖旧臣与武将集团对新帝心存观望，需要大批忠于自己的新官僚。", "en": "Needed a loyal administrative elite independent of his brother's old military clique." },
+          "choice": { "zh": "977 年一次录取进士及诸科五百余人（远超唐代每次二三十人），并大幅提高文官待遇。", "en": "Admitted over 500 exam graduates in a single 977 session—tenfold Tang averages—and raised civil salaries." },
+          "tradeoff": { "zh": "迅速巩固文治与社会流动，也正式打开了北宋“冗官”与财政膨胀的闸门。", "en": "Consolidated literati governance and social mobility, while opening the floodgates to officialdom bloat." }
+        }
+      ],
+      "historiographyWarning": {
+        "zh": "976 年“烛影斧声”加上太祖两子（赵德昭自杀、赵德芳暴卒）及亲弟赵廷美被贬死，构成宋初最大政治疑云。现有史料（《湘山野录》等）均间接且矛盾，不能实锤谋杀，但“继位合法性焦虑驱动急功近利北伐”是学界高度共识的因果链。",
+        "en": "Between 'Candle Shadows & Axe Sounds' (976) and the untimely deaths of Taizu's two sons and younger brother, foul play cannot be proven definitively from surviving texts—yet his legitimacy anxiety clearly drove the reckless 979 campaign."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "979 年高粱河惨败与 986 年雍熙北伐失败（名将杨业战死）后，宋太宗明确提出“国家若无外忧，必有内患，外忧不过边事，唯奸邪无状若为内患深可惧也”，定调宋代“守内虚外”。", "en": "After defeats in 979 and 986 (where general Yang Ye died), Taizong explicitly prioritized suppressing internal rebellion over external conquest." },
+          "source": { "zh": "《续资治通鉴长编》卷三十二", "en": "Xu Zizhi Tongjian Changbian, Vol. 32" }
+        }
+      ]
+    },
+    {
+      "id": "xiao-chuo",
+      "name": { "zh": "萧绰（萧太后）", "en": "Empress Dowager Xiao" },
+      "courtesyOrTitle": { "zh": "辽承天太后 · 实际掌权 27 年", "en": "Regent Empress of Liao (r. 982–1009)" },
+      "laneId": "northern-steppe",
+      "regimeIds": ["liao"],
+      "birthYear": 953,
+      "deathYear": 1009,
+      "peakStartYear": 982,
+      "peakEndYear": 1005,
+      "role": { "zh": "辽国鼎盛期统筹者与澶渊缔约人", "en": "Stateswoman of Liao's Golden Age" },
+      "oneLiner": {
+        "zh": "辽景宗驾崩后以 30 岁孤儿寡母接盘，联手汉臣韩德让与名将耶律休哥击溃宋军雍熙北伐，亲征逼出澶渊百年均势。",
+        "en": "Took the regency at 30 with a child emperor, partnered with Han minister Han Derang to crush Song's 986 invasion, and led the 1004 campaign that forged the Chanyuan Treaty."
+      },
+      "questionTags": ["chuan", "bing", "ren", "wai"],
+      "decisions": [
+        {
+          "year": 982,
+          "title": { "zh": "稳定主少国疑，重用韩德让与耶律休哥", "en": "Consolidating Regency via Cross-Ethnic Coalition" },
+          "constraint": { "zh": "辽圣宗年仅 12 岁即位，契丹宗室诸王手握重兵蠢蠢欲动，外部北宋虎视燕云。", "en": "Twelve-year-old emperor faced powerful Khitan princes internally and Song armies externally." },
+          "choice": { "zh": "收宗室兵权、任用汉人政治家韩德让总揽朝政、授耶律休哥南面军权并推行汉化法制。", "en": "Curbed princely militias, elevated Han statesman Han Derang to top office, entrusted southern defense to Yelü Xiuge, and standardized legal codes." },
+          "tradeoff": { "zh": "打破草原王朝必因幼主分裂的宿命，把辽推向全盛期；1004 年见好就收签澶渊之盟，实现军事与财政双赢。", "en": "Prevented succession civil war, launched Liao's golden age, and prudently converted military leverage into long-term fiscal gains in 1004." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "1004 年萧太后与辽圣宗亲率大军南下直抵澶州，在主将萧挞凛中宋军床子弩阵亡后，顺势与宋议和签下澶渊之盟。", "en": "In 1004, Empress Xiao and Emperor Shengzong personally led troops to Chanzhou; after top general Xiao Talin fell to a Song siege crossbow, she pragmatically negotiated the Chanyuan Treaty." },
+          "source": { "zh": "《辽史·圣宗本纪》《续资治通鉴长编》卷五十八", "en": "History of Liao & Changbian, Vol. 58" }
+        }
+      ]
+    },
+    {
+      "id": "kou-zhun",
+      "name": { "zh": "寇准", "en": "Kou Zhun" },
+      "courtesyOrTitle": { "zh": "北宋宰相 · 澶渊主战派", "en": "Song Chancellor · Chanyuan Architect" },
+      "laneId": "central-plains",
+      "regimeIds": ["northern-song"],
+      "birthYear": 961,
+      "deathYear": 1023,
+      "peakStartYear": 1004,
+      "peakEndYear": 1006,
+      "role": { "zh": "硬拉真宗渡河稳住军心的危机决策者", "en": "Crisis Chancellor Who Held the Line at Chanzhou" },
+      "oneLiner": {
+        "zh": "辽军兵临黄河时满朝主逃金陵/成都，他硬拽着宋真宗渡过浮桥御驾亲征，才换来对等谈判筹码。",
+        "en": "When court elites urged fleeing south, he forced Emperor Zhenzong across the Yellow River to restore morale and win leverage at the bargaining table."
+      },
+      "questionTags": ["wai", "bing", "qian"],
+      "decisions": [
+        {
+          "year": 1004,
+          "title": { "zh": "力排南逃议，劝真宗亲征澶州并订盟", "en": "Vetoing Retreat & Securing the Chanyuan Treaty" },
+          "constraint": { "zh": "王钦若主逃金陵、陈尧叟主逃成都，若皇帝南逃，黄河以北瞬间崩溃。", "en": "Senior advisors urged fleeing to Nanjing or Chengdu; imperial flight would collapse northern defenses overnight." },
+          "choice": { "zh": "坚持真宗北渡黄河现身北城鼓舞士气；面对辽军孤军深入之势，以岁币银 10 万两、绢 20 万匹订立兄弟之盟。", "en": "Insisted the emperor cross to the northern ramparts, then settled on annual silver/silk payments as equals." },
+          "tradeoff": { "zh": "经济上远低于军费且换来约 120 年和平；但事后王钦若以“城下之盟”进谗，真宗大搞天书封禅挽面子且逐渐废弛武备。", "en": "Financially far cheaper than war and secured ~120 years of peace—yet humiliated Zhenzong into wasteful rituals and military complacency." }
+        }
+      ],
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "澶渊之盟约定宋辽为兄弟之国（宋为兄），宋年输银十万两、绢二十万匹，双方开设榷场互通贸易，宋辽边境维持和平直至 1120 年代。", "en": "Chanyuan established fraternal equality, annual Song payments of 100,000 taels of silver and 200,000 bolts of silk, and legal border markets—keeping peace until the 1120s." },
+          "source": { "zh": "《续资治通鉴长编》卷五十八", "en": "Xu Zizhi Tongjian Changbian, Vol. 58" }
+        },
+        {
+          "kind": "benno",
+          "date": "2026-11-24",
+          "text": { "zh": "澶渊之盟本身是划算的交易——岁币远比打仗的军费少，还能靠榷场把钱赚回来；真正的错在签完之后没有趁和平期练兵，拿钱买平安买成了习惯。", "en": "Chanyuan itself was a smart financial trade—tribute cost far less than war and trade recouped it. The real error was failing to reform the army during the peace it bought." }
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "ev-907-tang-fall",
+      "year": 907,
+      "laneId": "central-plains",
+      "regimeId": "later-liang",
+      "title": { "zh": "朱温篡唐，五代十国开启", "en": "Zhu Wen Ends Tang · Five Dynasties Begin" },
+      "shortTitle": { "zh": "朱温篡唐", "en": "Fall of Tang" },
+      "severity": "inflection",
+      "questionTags": ["ming", "bing", "di"],
+      "figureIds": ["zhu-wen"],
+      "summary": {
+        "zh": "安史之乱 150 年后的终极清算：中原步入 53 年换 5 朝 14 帝的军阀高频轮换，南方同步割据成十国。",
+        "en": "150 years after An Lushan, Tang formally collapses into 53 years of rapid northern coups and southern fragmentation."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "907 年朱温建立后梁，同年耶律阿保机统一契丹诸部，吴越钱镠、前蜀王建等相继自立，中国进入五代十国。", "en": "In 907, Zhu Wen founded Later Liang in the exact same year Yelü Abaoji unified the Khitan tribes and regional kings crystallized across the South." },
+          "source": { "zh": "《资治通鉴》卷二百六十六", "en": "Zizhi Tongjian, Vol. 266" }
+        }
+      ]
+    },
+    {
+      "id": "ev-916-liao-founding",
+      "year": 916,
+      "laneId": "northern-steppe",
+      "regimeId": "liao",
+      "title": { "zh": "耶律阿保机称帝建国（契丹 / 辽）", "en": "Yelü Abaoji Proclaims Khitan Empire" },
+      "shortTitle": { "zh": "契丹建国", "en": "Khitan Empire" },
+      "severity": "major",
+      "questionTags": ["ming", "di", "wai"],
+      "figureIds": ["yelu-abaoji"],
+      "summary": {
+        "zh": "草原力量第一次在中原大分裂期同步完成帝国制度升级，为日后接管燕云与宋辽百年均势埋下伏笔。",
+        "en": "Steppe tribes institutionalize hereditary emperorship during China's fragmentation, setting up a century-long rival."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "916 年阿保机建元神册，开始系统吸收中原汉族流民与官制，不再只是单纯掠夺式游牧部落。", "en": "In 916, Abaoji adopted an imperial reign era and integrated Han administrators, moving beyond pure pastoral raiding." },
+          "source": { "zh": "《辽史·太祖本纪》", "en": "History of Liao, Annals of Taizu" }
+        }
+      ]
+    },
+    {
+      "id": "ev-936-yanyun",
+      "year": 936,
+      "laneId": "central-plains",
+      "regimeId": "later-jin",
+      "title": { "zh": "石敬瑭割让燕云十六州", "en": "Cession of the Yanyun Sixteen Prefectures" },
+      "shortTitle": { "zh": "割让燕云", "en": "Yanyun Ceded" },
+      "severity": "inflection",
+      "questionTags": ["wai", "ming", "di"],
+      "figureIds": ["shi-jingtang"],
+      "summary": {
+        "zh": "东亚百年地缘分水岭：长城山险防线易主契丹，华北平原从此门户洞开，直接锁死北宋三百年国防困境。",
+        "en": "The geopolitical watershed of medieval East Asia: handing the Great Wall passes to Liao left North China permanently exposed."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "936 年石敬瑭借契丹兵灭后唐建后晋，割让北起燕山、西至大同的十六州。", "en": "Shi Jingtang ceded 16 strategic prefectures spanning Beijing to Datong in exchange for Khitan intervention." },
+          "source": { "zh": "《资治通鉴》卷二百八十", "en": "Zizhi Tongjian, Vol. 280" }
+        },
+        {
+          "kind": "interp",
+          "text": { "zh": "这不只是军事失地，更让契丹获得了完整农耕税基和幽州战略枢纽，进化为半游牧半农耕的超级强权。", "en": "Beyond losing mountain walls, ceding Yanyun gave Liao an agrarian tax base and urban hub—transforming it into a hybrid superpower." }
+        }
+      ]
+    },
+    {
+      "id": "ev-951-guo-wei-huangqi",
+      "year": 951,
+      "laneId": "central-plains",
+      "regimeId": "later-zhou",
+      "title": { "zh": "郭威澶州黄旗加身，后周建立", "en": "Guo Wei's Yellow-Banner Coup · Later Zhou" },
+      "shortTitle": { "zh": "黄旗加身", "en": "Yellow Banner" },
+      "severity": "major",
+      "questionTags": ["bing", "chuan"],
+      "figureIds": ["guo-wei", "feng-dao"],
+      "summary": {
+        "zh": "五代骄兵拥立模式的成熟模板，同时也成为十年后赵匡胤陈桥黄袍加身的直接预演。",
+        "en": "The mature barracks-coup template—and the exact dress rehearsal for Zhao Kuangyin's Chenqiao mutiny nine years later."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "郭威 951 年建后周后一反前朝苛政，励精图治，而刘崇同年在太原建北汉形成北方钉子户。", "en": "Guo Wei founded Later Zhou in 951 and launched fiscal relief, while Northern Han broke away in Taiyuan the same year." },
+          "source": { "zh": "《资治通鉴》卷二百九十", "en": "Zizhi Tongjian, Vol. 290" }
+        }
+      ]
+    },
+    {
+      "id": "ev-954-chai-rong-reform",
+      "year": 954,
+      "laneId": "central-plains",
+      "regimeId": "later-zhou",
+      "title": { "zh": "高平之战与柴荣全面整军改革", "en": "Battle of Gaoping & Chai Rong's Army Reform" },
+      "shortTitle": { "zh": "高平整军", "en": "Gaoping Reform" },
+      "severity": "major",
+      "questionTags": ["bing", "qian", "ren"],
+      "figureIds": ["chai-rong", "zhao-kuangyin"],
+      "summary": {
+        "zh": "柴荣砍掉骄兵毒瘤、建立殿前司精锐，随后毁佛铸钱、夺南唐江北十四州——统一引擎正式点火。",
+        "en": "Chai Rong purged mutinous officers, created elite Palace Corps, boosted coinage, and seized Huainan—igniting reunification."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "高平之战中赵匡胤奋勇突击获柴荣破格提拔，逐步升至殿前都点检。", "en": "Zhao Kuangyin's bravery at Gaoping earned rapid promotion straight up to Palace Corps commander." },
+          "source": { "zh": "《资治通鉴》卷二百九十一", "en": "Zizhi Tongjian, Vol. 291" }
+        }
+      ]
+    },
+    {
+      "id": "ev-959-chai-rong-death",
+      "year": 959,
+      "laneId": "central-plains",
+      "regimeId": "later-zhou",
+      "title": { "zh": "柴荣北伐病逝（39 岁历史拐点）", "en": "Chai Rong Dies at 39 on Northern Campaign" },
+      "shortTitle": { "zh": "柴荣早逝", "en": "Chai Rong Dies" },
+      "severity": "inflection",
+      "questionTags": ["chuan", "bing", "wai"],
+      "figureIds": ["chai-rong", "zhao-kuangyin"],
+      "summary": {
+        "zh": "收复燕云仅差一步却突染重病，7 岁幼主继位，“主少国疑 + 精兵归将”立刻触发半年后的改朝换代。",
+        "en": "Struck down weeks from marching on Youzhou, leaving a 7-year-old heir—triggering regime change six months later."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "959 年六月柴荣病逝，七岁柴宗训继位；赵匡胤任殿前都点检掌天下最精锐禁军。", "en": "Chai Rong died in June 959 leaving 7-year-old Chai Zongxun while Zhao Kuangyin held command of the elite guards." },
+          "source": { "zh": "《资治通鉴》卷二百九十四", "en": "Zizhi Tongjian, Vol. 294" }
+        }
+      ]
+    },
+    {
+      "id": "ev-960-chenqiao",
+      "year": 960,
+      "laneId": "central-plains",
+      "regimeId": "northern-song",
+      "title": { "zh": "陈桥兵变，北宋建立", "en": "Chenqiao Mutiny · Founding of Northern Song" },
+      "shortTitle": { "zh": "陈桥兵变", "en": "Song Founded" },
+      "severity": "inflection",
+      "questionTags": ["ming", "bing", "chuan"],
+      "figureIds": ["zhao-kuangyin", "zhao-pu", "zhao-guangyi"],
+      "summary": {
+        "zh": "借北汉辽军南侵军报出师陈桥驿，黄袍加身回师和平禅让——五代最后一次成功兵变。",
+        "en": "On a frontier alert, troops draped the yellow robe on Zhao Kuangyin at Chenqiao—the final successful barracks coup of the Five Dynasties."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "960 年正月赵匡胤定国号“宋”，改元建隆，仍都开封，几乎完整继承后周精锐与统一进程。", "en": "In early 960, Zhao Kuangyin founded the Song Dynasty in Kaifeng, inheriting Later Zhou's intact military and fiscal foundation." },
+          "source": { "zh": "《续资治通鉴长编》卷一", "en": "Xu Zizhi Tongjian Changbian, Vol. 1" }
+        },
+        {
+          "kind": "disputed",
+          "text": { "zh": "官修史书强调赵匡胤醉卧不知、被迫接受黄袍；学界普遍认为陈桥兵变由赵匡胤、赵普、赵光义等周密策划，军情很可能是虚报。", "en": "Official annals claim Zhao woke up surprised by the yellow robe; historians overwhelmingly view Chenqiao as a carefully staged coup by Zhao, Zhao Pu, and Zhao Guangyi." },
+          "source": { "zh": "《宋史·太祖本纪》vs 邓广铭等宋史考证", "en": "History of Song vs. Deng Guangming et al." }
+        }
+      ]
+    },
+    {
+      "id": "ev-961-cup-of-wine",
+      "year": 961,
+      "laneId": "central-plains",
+      "regimeId": "northern-song",
+      "title": { "zh": "杯酒释兵权与宋初分权重构", "en": "Cup-of-Wine Buyout & Separation of Powers" },
+      "shortTitle": { "zh": "杯酒释兵权", "en": "Cup of Wine" },
+      "severity": "inflection",
+      "questionTags": ["bing", "di", "qian", "ren"],
+      "figureIds": ["zhao-kuangyin", "zhao-pu"],
+      "summary": {
+        "zh": "把“防止下一个陈桥兵变”写成国家底层架构：收兵权、拆枢密三衙、文官知州通判、转运使收财。",
+        "en": "Hard-coded anti-coup isolation into the state OS: peaceful buyout of generals, split military command, civil prefects, and central tax extraction."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "961 年起石守信、高怀德等禁军大将陆续交出殿前司与侍卫司兵权，出任虚衔节度使；从此三百年宋史再无一次大将兵变成功。", "en": "From 961, top guard commanders surrendered field authority for lucrative sinecures; no military coup succeeded in the next 319 years of Song rule." },
+          "source": { "zh": "《续资治通鉴长编》卷二", "en": "Xu Zizhi Tongjian Changbian, Vol. 2" }
+        }
+      ]
+    },
+    {
+      "id": "ev-962-otto-hre",
+      "year": 962,
+      "laneId": "world-sync",
+      "regimeId": "hre-otto",
+      "title": { "zh": "奥托一世加冕神圣罗马皇帝", "en": "Otto I Crowned Holy Roman Emperor" },
+      "shortTitle": { "zh": "奥托加冕神罗", "en": "Otto I · HRE" },
+      "severity": "parallel",
+      "questionTags": ["ming", "di"],
+      "figureIds": [],
+      "summary": {
+        "zh": "距北宋建国仅两年！东西方几乎同步重建秩序，但宋走向“单一法统 + 极致文官集权”，神罗走向“教皇/皇帝双 CA + 诸侯分权”。",
+        "en": "Just two years after Song's founding: East and West rebuilt order simultaneously on opposite architectures—single-CA bureaucracy vs. dual-CA feudalism."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "962 年奥托一世在罗马受教皇加冕，建立延续至 1806 年的神圣罗马帝国政治框架。", "en": "Otto I's 962 papal coronation in Rome inaugurated the Holy Roman Empire, enduring in shifting forms until 1806." },
+          "source": { "zh": "《剑桥中世纪史》第三卷", "en": "New Cambridge Medieval History, Vol. 3" }
+        }
+      ]
+    },
+    {
+      "id": "ev-965-shu-quan-rebellion",
+      "year": 965,
+      "laneId": "bashu",
+      "regimeId": "later-shu",
+      "title": { "zh": "66 天平后蜀、孟昶暴卒与全师雄之乱", "en": "Conquest of Later Shu & Quan Shixiong Uprising" },
+      "shortTitle": { "zh": "平后蜀与全师雄乱", "en": "Shu & Revolt" },
+      "severity": "major",
+      "questionTags": ["di", "bing", "qian"],
+      "figureIds": ["zhao-kuangyin", "meng-chang", "quan-shixiong"],
+      "summary": {
+        "zh": "军事胜利极快，但王全斌掠蜀激起十万大乱，逼出赵匡胤严惩功臣与之后下江南的军纪底线。",
+        "en": "Lightning 66-day conquest followed by looting that ignited a 100,000-strong rebellion, forcing Taizu to overhaul occupation discipline."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "965 年宋军灭后蜀获得丰厚库藏，但因处置降兵与掠民激起两川大乱，平叛历时近两年。", "en": "Song gained vast Sichuan wealth in 965, only to spend nearly two years suppressing the revolt provoked by its own commanders." },
+          "source": { "zh": "《续资治通鉴长编》卷六至卷八", "en": "Xu Zizhi Tongjian Changbian, Vols. 6–8" }
+        }
+      ]
+    },
+    {
+      "id": "ev-975-southern-tang",
+      "year": 975,
+      "laneId": "jiangnan",
+      "regimeId": "wu-southern-tang",
+      "title": { "zh": "曹彬克金陵，南唐灭亡", "en": "Fall of Southern Tang (Nanjing Taken)" },
+      "shortTitle": { "zh": "灭南唐", "en": "Fall of S. Tang" },
+      "severity": "major",
+      "questionTags": ["di", "wai", "qian"],
+      "figureIds": ["zhao-kuangyin", "li-yu"],
+      "summary": {
+        "zh": "吸取后蜀教训，曹彬严束军纪和平接管金陵，南方最富庶的江南核心并入北宋版图。",
+        "en": "Applying the Shu lesson, Cao Bin kept strict discipline taking Nanjing, peacefully absorbing the richest southern kingdom."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "975 年十一月金陵城破，曹彬称病要求诸将立誓不妄杀一人，城内市井很快恢复如常。", "en": "When Nanjing fell in Nov 975, Cao Bin feigned illness until officers swore not to massacre civilians, keeping the city intact." },
+          "source": { "zh": "《续资治通鉴长编》卷十六", "en": "Xu Zizhi Tongjian Changbian, Vol. 16" }
+        }
+      ]
+    },
+    {
+      "id": "ev-976-axe-shadow",
+      "year": 976,
+      "laneId": "central-plains",
+      "regimeId": "northern-song",
+      "title": { "zh": "烛影斧声：宋太祖骤逝，太宗继位", "en": "Candle Shadows & Axe Sounds · Taizong Accedes" },
+      "shortTitle": { "zh": "烛影斧声", "en": "Axe Shadows" },
+      "severity": "inflection",
+      "questionTags": ["chuan", "ming"],
+      "figureIds": ["zhao-kuangyin", "zhao-guangyi", "zhao-pu"],
+      "summary": {
+        "zh": "千年悬案也是宋初路线拐点：兄终弟及的合法性焦虑，直接催生了太宗急躁北伐与更加猜忌武将的统治风格。",
+        "en": "Song's greatest succession mystery—and a turning point whose legitimacy anxiety drove Taizong's rushed northern campaigns."
+      },
+      "claims": [
+        {
+          "kind": "disputed",
+          "text": { "zh": "976 年十月雪夜赵匡胤召晋王赵光义饮酒，屏退左右，外间遥见烛影摇曳、闻柱斧戳雪声，次日太祖驾崩。究竟系突发心脑疾病还是弑兄篡位，千年无定论。", "en": "On a snowy night in late 976, after a private drinking session with Zhao Guangyi, Taizu died by morning. Whether stroke or regicide remains unproven." },
+          "source": { "zh": "僧文莹《续湘山野录》与《续资治通鉴长编》卷十七", "en": "Wenying's Xu Xiangshan Yelu & Changbian, Vol. 17" }
+        }
+      ]
+    },
+    {
+      "id": "ev-978-wuyue-submit",
+      "year": 978,
+      "laneId": "jiangnan",
+      "regimeId": "wuyue",
+      "title": { "zh": "钱俶纳土归宋", "en": "Qian Chu Peacefully Cedes Wuyue" },
+      "shortTitle": { "zh": "吴越纳土", "en": "Wuyue Cedes" },
+      "severity": "major",
+      "questionTags": ["di", "qian", "wai"],
+      "figureIds": ["qian-chu", "zhao-guangyi"],
+      "summary": {
+        "zh": "不费一兵一卒收回两浙十三州，东南经济引擎毫发无损汇入北宋。",
+        "en": "Thirteen wealthy prefectures integrated without a single battle, handing Song its future fiscal engine unscathed."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "978 年五月钱俶正式献土，同年陈洪进亦献漳泉二州，南方十国至此全部归入北宋。", "en": "Qian Chu's May 978 submission—alongside Zhangzhou and Quanzhou—completed Northern Song's unification of South China." },
+          "source": { "zh": "《续资治通鉴长编》卷十九", "en": "Xu Zizhi Tongjian Changbian, Vol. 19" }
+        }
+      ]
+    },
+    {
+      "id": "ev-979-gaoliang-river",
+      "year": 979,
+      "laneId": "northern-steppe",
+      "regimeId": "liao",
+      "title": { "zh": "宋灭北汉 & 高粱河惨败", "en": "Fall of Northern Han & Disaster at Gaoliang River" },
+      "shortTitle": { "zh": "高粱河之败", "en": "Gaoliang Rout" },
+      "severity": "inflection",
+      "questionTags": ["bing", "wai", "chuan"],
+      "figureIds": ["zhao-guangyi"],
+      "summary": {
+        "zh": "五月刚结束五代十国残局（灭北汉），七月疲师冒进幽州即遭辽军合围大败，太宗中箭乘驴车南逃。",
+        "en": "Barely two months after finishing Northern Han, exhausted Song forces overreached at Beijing and suffered a crushing Liao ambush."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "979 年五月北汉刘继元降，五代十国正式终结；七月高粱河之战宋军惨败，宋太宗股中两箭坐驴车脱险。", "en": "Northern Han fell in May 979 ending the Ten Kingdoms; in July, Liao routed Song at Gaoliang River and wounded Taizong fled by donkey cart." },
+          "source": { "zh": "《续资治通鉴长编》卷二十", "en": "Xu Zizhi Tongjian Changbian, Vol. 20" }
+        }
+      ]
+    },
+    {
+      "id": "ev-986-yongxi-campaign",
+      "year": 986,
+      "laneId": "northern-steppe",
+      "regimeId": "liao",
+      "title": { "zh": "雍熙北伐惨败，北宋转向守势", "en": "Failure of the Yongxi Campaign · Defensive Pivot" },
+      "shortTitle": { "zh": "雍熙北伐败", "en": "Yongxi Defeat" },
+      "severity": "major",
+      "questionTags": ["bing", "wai"],
+      "figureIds": ["zhao-guangyi", "xiao-chuo"],
+      "summary": {
+        "zh": "趁辽圣宗年幼三路伐辽，却因曹彬孤军冒进、监军掣肘与萧太后稳健指挥惨败（名将杨业战死），北宋彻底放弃武力收复燕云。",
+        "en": "Three-pronged invasion against young Liao emperor failed due to poor coordination, court micromanagement, and Empress Xiao's defense—ending Song offensive hopes."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "986 年歧沟关之败与陈家谷杨业孤军殉国后，宋廷转而在河北修筑塘泊水网以防辽骑兵。", "en": "Following defeats at Qigou Pass and Yang Ye's stand at Chenjiagu in 986, Song built flooded moat-networks across Hebei to deter Liao cavalry." },
+          "source": { "zh": "《续资治通鉴长编》卷二十七", "en": "Xu Zizhi Tongjian Changbian, Vol. 27" }
+        }
+      ]
+    },
+    {
+      "id": "ev-1000-vikings-vinland",
+      "year": 1000,
+      "yearLabel": { "zh": "约 1000 年", "en": "~1000 CE" },
+      "laneId": "world-sync",
+      "regimeId": "byzantium-macedonian",
+      "title": { "zh": "维京人抵北美纽芬兰 & 拜占庭鼎盛", "en": "Norse Reach North America & Byzantium Peaks" },
+      "shortTitle": { "zh": "维京抵北美", "en": "Vikings · Vinland" },
+      "severity": "parallel",
+      "questionTags": ["wai", "di"],
+      "figureIds": [],
+      "summary": {
+        "zh": "就在宋辽为河北防线剑拔弩张的同一年代，维京航海者莱夫·埃里克松登陆北美纽芬兰，拜占庭巴西尔二世正把帝国推向顶峰。",
+        "en": "While Song and Liao squared off along the Yellow River, Leif Erikson landed in Newfoundland and Basil II pushed Byzantium to its medieval peak."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "加拿大纽芬兰兰塞奥兹牧草地遗址的放射性碳及树木年轮测年确认维京人于公元 1000–1021 年间已跨越大西洋定居。", "en": "Dendrochronology at L'Anse aux Meadows (Newfoundland) confirms Norse presence in North America around 1000–1021 CE." },
+          "source": { "zh": "Nature (2021), Kuitems et al. 树木年轮定年研究", "en": "Kuitems et al., Nature (2021)" }
+        }
+      ]
+    },
+    {
+      "id": "ev-1004-chanyuan",
+      "year": 1004,
+      "laneId": "central-plains",
+      "regimeId": "northern-song",
+      "title": { "zh": "澶渊之盟：百年南北均势成型", "en": "Treaty of Chanyuan · Century-Long Parity" },
+      "shortTitle": { "zh": "澶渊之盟", "en": "Chanyuan Treaty" },
+      "severity": "inflection",
+      "questionTags": ["wai", "qian", "bing", "ming"],
+      "figureIds": ["kou-zhun", "xiao-chuo"],
+      "summary": {
+        "zh": "寇准硬拉宋真宗渡河稳住战局，萧太后顺势议和：宋辽结为兄弟之国、岁币加榷场贸易，换来近 120 年和平。",
+        "en": "Kou Zhun pushed Emperor Zhenzong across the river while Empress Xiao settled for parity: annual silver/silk and border trade secured ~120 years of peace."
+      },
+      "claims": [
+        {
+          "kind": "fact",
+          "text": { "zh": "1004 年底（景德元年十二月）宋辽订约，标志着自 907 年唐亡以来持续近百年的中原—草原高烈度战乱终于落入稳态。", "en": "Signed in late 1004, Chanyuan finally brought nearly a century of post-Tang warfare into a stable diplomatic equilibrium." },
+          "source": { "zh": "《续资治通鉴长编》卷五十八", "en": "Xu Zizhi Tongjian Changbian, Vol. 58" }
+        },
+        {
+          "kind": "interp",
+          "text": { "zh": "澶渊之盟在传统华夷叙事中被斥为耻辱，但从经济与东亚外交史视角看，它是中国古代罕见的基于实力均势的多边条约和平样本。", "en": "Reviled by traditional moralists as humiliation, modern historians recognize Chanyuan as a rare East Asian balance-of-power diplomatic peace." }
+        }
+      ]
+    }
+  ],
+  "causalEdges": [
+    {
+      "id": "edge-1",
+      "fromEventId": "ev-907-tang-fall",
+      "toEventId": "ev-936-yanyun",
+      "kind": "causes",
+      "label": { "zh": "藩镇内斗升级引契丹入局", "en": "Warlord civil wars invite Khitan intervention" }
+    },
+    {
+      "id": "edge-2",
+      "fromEventId": "ev-907-tang-fall",
+      "toEventId": "ev-951-guo-wei-huangqi",
+      "kind": "causes",
+      "label": { "zh": "骄兵拥立形成高频政变循环", "en": "Mercenary armies normalize barracks coups" }
+    },
+    {
+      "id": "edge-3",
+      "fromEventId": "ev-951-guo-wei-huangqi",
+      "toEventId": "ev-960-chenqiao",
+      "kind": "triggers",
+      "label": { "zh": "黄旗加身成为陈桥兵变直接剧本", "en": "Yellow-banner coup templates Chenqiao" }
+    },
+    {
+      "id": "edge-4",
+      "fromEventId": "ev-954-chai-rong-reform",
+      "toEventId": "ev-960-chenqiao",
+      "kind": "causes",
+      "label": { "zh": "重整殿前司反将精兵集中到赵匡胤手中", "en": "Elite Palace Corps concentrates force in Zhao's hands" }
+    },
+    {
+      "id": "edge-5",
+      "fromEventId": "ev-959-chai-rong-death",
+      "toEventId": "ev-960-chenqiao",
+      "kind": "triggers",
+      "label": { "zh": "39岁早逝留七岁幼主触发接管窗口", "en": "Early death & 7-year-old heir open coup window" }
+    },
+    {
+      "id": "edge-6",
+      "fromEventId": "ev-960-chenqiao",
+      "toEventId": "ev-961-cup-of-wine",
+      "kind": "triggers",
+      "label": { "zh": "防止重演兵变，立刻锁死武将权限", "en": "Coup-proof immediately to prevent repeat Chenqiao" }
+    },
+    {
+      "id": "edge-7",
+      "fromEventId": "ev-960-chenqiao",
+      "toEventId": "ev-962-otto-hre",
+      "kind": "parallels",
+      "label": { "zh": "同代东西方制度分叉：集权单 CA vs 联邦双 CA", "en": "Simultaneous institutional fork: centralized Song vs. federated HRE" }
+    },
+    {
+      "id": "edge-8",
+      "fromEventId": "ev-965-shu-quan-rebellion",
+      "toEventId": "ev-975-southern-tang",
+      "kind": "causes",
+      "label": { "zh": "平蜀暴掠惨痛教训换来下江南严明军纪", "en": "Shu revolt lesson drives disciplined Nanjing takeover" }
+    },
+    {
+      "id": "edge-9",
+      "fromEventId": "ev-975-southern-tang",
+      "toEventId": "ev-978-wuyue-submit",
+      "kind": "triggers",
+      "label": { "zh": "南唐灭亡且未屠城，直接促成吴越和平纳土", "en": "Humane Southern Tang capture greases Wuyue's peaceful submission" }
+    },
+    {
+      "id": "edge-10",
+      "fromEventId": "ev-976-axe-shadow",
+      "toEventId": "ev-979-gaoliang-river",
+      "kind": "causes",
+      "label": { "zh": "继位合法性焦虑驱动急功近利北伐幽州", "en": "Succession anxiety drives rushed Youzhou gamble" }
+    },
+    {
+      "id": "edge-11",
+      "fromEventId": "ev-936-yanyun",
+      "toEventId": "ev-979-gaoliang-river",
+      "kind": "causes",
+      "label": { "zh": "燕云关隘掌握在辽手，宋军失去地利优势", "en": "Liao control of Yanyun passes tilts battlefield odds" }
+    },
+    {
+      "id": "edge-12",
+      "fromEventId": "ev-961-cup-of-wine",
+      "toEventId": "ev-986-yongxi-campaign",
+      "kind": "causes",
+      "label": { "zh": "分权与阵图遥控削弱前线临机协同能力", "en": "Command fragmentation & micromanagement blunt offense" }
+    },
+    {
+      "id": "edge-13",
+      "fromEventId": "ev-986-yongxi-campaign",
+      "toEventId": "ev-1004-chanyuan",
+      "kind": "causes",
+      "label": { "zh": "军事僵局迫使双方以条约与岁币锁定百年均势", "en": "Military stalemate channels both sides into treaty parity" }
+    }
+  ],
+  "matrixColumns": [
+    {
+      "id": "col-five-dynasties",
+      "title": { "zh": "五代中原（907–960）", "en": "Five Dynasties (907–960)" },
+      "subtitle": { "zh": "藩镇武人高频轮换期", "en": "High-Churn Warlord Era" },
+      "accent": "#E59A4B",
+      "assessments": {
+        "ming": {
+          "status": "critical",
+          "answer": { "zh": "“天子宁有种耶？兵强马壮者为之耳”——合法性跌到历史冰点。", "en": "'Whoever has the strongest troops takes the throne'—legitimacy hits rock bottom." },
+          "systemNote": { "zh": "根证书失效，谁算力/武力强谁覆盖主节点。", "en": "Broken Root CA; hostile takeovers normalized." }
+        },
+        "qian": {
+          "status": "tension",
+          "answer": { "zh": "苛捐与战乱重创中原，直至后周郭威/柴荣才靠减赋毁佛回血。", "en": "War taxation bled North China until Later Zhou's fiscal repairs." },
+          "systemNote": { "zh": "吞吐大面积抖动，资源多被军饷吞噬。", "en": "Severe resource starvation under constant troop payouts." }
+        },
+        "bing": {
+          "status": "critical",
+          "answer": { "zh": "兵只认将不认朝廷，骄兵把拥立新君当“发奖金”。", "en": "Soldiers answered to generals, treating coups as payout events." },
+          "systemNote": { "zh": "root 权限裸奔在军头手里，无任何隔离。", "en": "Unrestricted root privileges held by field commanders." }
+        },
+        "di": {
+          "status": "critical",
+          "answer": { "zh": "节度使集兵、财、民于一身，随时独立成十国或北伐篡位。", "en": "Military governors combined arms, tax, and administration." },
+          "systemNote": { "zh": "节点自治失控，网络高频脑裂分叉。", "en": "Runaway regional autonomy causing continuous network splits." }
+        },
+        "ren": {
+          "status": "tension",
+          "answer": { "zh": "门阀彻底消亡；冯道式职业文官在乱世勉强维系政务与雕版印经。", "en": "Old aristocrats vanished; pragmatic bureaucrats like Feng Dao kept basic admin alive." },
+          "systemNote": { "zh": "运维班底靠惯性续命，缺乏新的人才漏斗。", "en": "Legacy operators keeping lights on with minimal fresh hiring." }
+        },
+        "chuan": {
+          "status": "critical",
+          "answer": { "zh": "53 年换 5 朝 8 姓 14 帝，一旦幼主登基几乎必遭篡位。", "en": "5 dynasties & 14 emperors in 53 years; any child heir triggered instant coup." },
+          "systemNote": { "zh": "无确定性选主协议，重启即故障。", "en": "Zero consensus protocol; every leader failover crashes." }
+        },
+        "wai": {
+          "status": "critical",
+          "answer": { "zh": "936 年石敬瑭割燕云十六州，把国防门户亲手交给契丹。", "en": "936 cession of Yanyun surrendered the northern mountain wall to Liao." },
+          "systemNote": { "zh": "主动拆除边界防火墙换取内战外援。", "en": "Perimeter firewall traded away for domestic coup support." }
+        }
+      }
+    },
+    {
+      "id": "col-early-song",
+      "title": { "zh": "北宋初（960–1005）", "en": "Early Northern Song" },
+      "subtitle": { "zh": "极致分权与文治重构", "en": "Extreme Isolation & Civil State" },
+      "accent": "#2DD4BF",
+      "assessments": {
+        "ming": {
+          "status": "stable",
+          "answer": { "zh": "和平禅让、不杀柴氏与功臣、与士大夫共治，迅速重建高信任法统。", "en": "Bloodless transfer, sparing generals, and partnering with literati restored durable legitimacy." },
+          "systemNote": { "zh": "重新签发高公信力单一根证书。", "en": "Re-established a trusted single Root CA." }
+        },
+        "qian": {
+          "status": "tension",
+          "answer": { "zh": "转运使把地方财赋收归中央，早期富庶但冗兵冗官开始滚雪球。", "en": "Centralized fiscal extraction created early surpluses alongside rising payroll drag." },
+          "systemNote": { "zh": "内存回收极强，但后台常驻进程（冗兵官）持续吃配额。", "en": "Strong central GC offset by bloated background daemon overhead." }
+        },
+        "bing": {
+          "status": "asymmetric",
+          "answer": { "zh": "杯酒释兵权 + 枢密院/三衙分立 + 更戍法 + 阵图：防内满分，打野战吃亏。", "en": "Split mobilization/command + rotating garrisons: 100% coup-proof, low offensive agility." },
+          "systemNote": { "zh": "最小权限做到极致，安全拉满而战力延迟剧增。", "en": "Maximum least-privilege security at the cost of high combat latency." }
+        },
+        "di": {
+          "status": "reformed",
+          "answer": { "zh": "文官知州 + 通判互监 + 路级四司互不统属，永久根除藩镇。", "en": "Civil prefects + co-administrators + 4 parallel circuit offices ended warlordism forever." },
+          "systemNote": { "zh": "强中心化微服务治理，彻底消灭地方分叉。", "en": "Centralized control plane eliminating regional forks." }
+        },
+        "ren": {
+          "status": "reformed",
+          "answer": { "zh": "大幅扩招科举、殿试糊名，把天下精英批量吸纳进文官体制。", "en": "Massively expanded blind-graded civil exams absorbed talent nationwide." },
+          "systemNote": { "zh": "高吞吐标准化招聘管道正式上线。", "en": "High-throughput standardized talent pipeline deployed." }
+        },
+        "chuan": {
+          "status": "tension",
+          "answer": { "zh": "976 烛影斧声引发兄终弟及争议，太宗清洗后才回归嫡系稳定传承。", "en": "976 brother-to-brother transition sparked lasting doubt before stabilizing." },
+          "systemNote": { "zh": "第一次主节点切换留存异常日志，此后协议趋稳。", "en": "Anomalous first failover followed by stable elections." }
+        },
+        "wai": {
+          "status": "asymmetric",
+          "answer": { "zh": "979/986 两次北伐失败后改守势，1004 澶渊之盟用岁币买下百年和平。", "en": "Failed 979/986 offensives yielded to the 1004 Chanyuan treaty buying a century of peace." },
+          "systemNote": { "zh": "失去硬防火墙后，改用 SLA 付费协议买稳定带宽。", "en": "Without hardware firewall, switched to paid SLA peace treaty." }
+        }
+      }
+    },
+    {
+      "id": "col-liao",
+      "title": { "zh": "契丹 / 辽（907–1005）", "en": "Khitan / Liao Empire" },
+      "subtitle": { "zh": "草原与农耕双轨帝国", "en": "Dual-Runtime Conquest State" },
+      "accent": "#F46B6B",
+      "assessments": {
+        "ming": {
+          "status": "reformed",
+          "answer": { "zh": "兼具草原可汗与中原皇帝双重身份，1004 获北宋承认为平等“兄弟之国”。", "en": "Merged steppe khan and Chinese emperor titles; gained equal status with Song in 1004." },
+          "systemNote": { "zh": "双协议适配层，兼顾部落与汉民认同。", "en": "Dual-protocol identity layer bridging steppe and sedentary norms." }
+        },
+        "qian": {
+          "status": "stable",
+          "answer": { "zh": "燕云汉民赋税 + 草原畜牧 + 澶渊岁币与榷场贸易，财政结构多元稳健。", "en": "Yanyun agrarian taxes + pastoral herds + Chanyuan silver/trade created balanced revenues." },
+          "systemNote": { "zh": "多源收入缓冲单一生态波动。", "en": "Multi-source revenue hedging ecological volatility." }
+        },
+        "bing": {
+          "status": "stable",
+          "answer": { "zh": "皮室军铁骑 + 部落兵 + 汉人步兵，机动与攻城兼备，两挫宋军主力。", "en": "Elite heavy cavalry plus Han infantry repeatedly defeated Song offensives." },
+          "systemNote": { "zh": "低延迟高机动集群，擅长反击与奔袭。", "en": "Low-latency mobile strike force." }
+        },
+        "di": {
+          "status": "reformed",
+          "answer": { "zh": "南北面官“因俗而治” + 五京捺钵巡行，兼容迥异的两种生产方式。", "en": "Northern/Southern Chancelleries + seasonal imperial court governed two worlds separately." },
+          "systemNote": { "zh": "经典异构多租户隔离架构。", "en": "Classic heterogeneous multi-tenant isolation." }
+        },
+        "ren": {
+          "status": "reformed",
+          "answer": { "zh": "既保留契丹贵族核心（耶律/萧氏），又重用韩延徽、韩德让等汉人顶级政治家。", "en": "Combined Yelü/Xiao nobility with top Han statesmen like Han Derang." },
+          "systemNote": { "zh": "跨生态联合招募核心架构师。", "en": "Cross-domain executive recruitment." }
+        },
+        "chuan": {
+          "status": "tension",
+          "answer": { "zh": "早期部落世选与嫡长制冲突频繁；萧太后临朝 27 年稳住承继并推向鼎盛。", "en": "Early succession clashes resolved during Empress Dowager Xiao's 27-year stabilizing regency." },
+          "systemNote": { "zh": "靠强力监护节点度过选主脆弱期。", "en": "Strong regent supervisor stabilized leader transitions." }
+        },
+        "wai": {
+          "status": "stable",
+          "answer": { "zh": "背靠长城关隘可攻可守，澶渊后避免被中原消耗，战略收益最大化。", "en": "Controlled the mountain wall; locked in durable gains without overextending southward." },
+          "systemNote": { "zh": "占据核心网关位置，掌握攻防主动权。", "en": "Held the strategic gateway, dictating engagement terms." }
+        }
+      }
+    },
+    {
+      "id": "col-europe",
+      "title": { "zh": "十世纪欧洲（神罗 / 拜占庭）", "en": "10th-c. Europe (HRE / Byzantium)" },
+      "subtitle": { "zh": "同代欧亚分叉对照组", "en": "Eurasian Divergence Control Group" },
+      "accent": "#38BDF8",
+      "assessments": {
+        "ming": {
+          "status": "asymmetric",
+          "answer": { "zh": "西欧皇帝须经教皇加冕，教权与王权双中心长期互相掣肘。", "en": "Western emperors needed papal coronation; Crown and Church checked each other." },
+          "systemNote": { "zh": "双 Root CA 互掣，给诸侯与城市留出博弈裂缝。", "en": "Dual Root CAs left bargaining room for nobles and towns." }
+        },
+        "qian": {
+          "status": "tension",
+          "answer": { "zh": "西欧封建庄园货币化弱；拜占庭靠小农税基繁荣，但同样受贵族土地兼并困扰。", "en": "Western feudal estates lacked central cash tax; Byzantium fought magnate land grabs." },
+          "systemNote": { "zh": "西欧高度去中心化低税收；拜占庭面临同类内存泄漏。", "en": "Low central tax in the West; familiar land-leak battle in Byzantium." }
+        },
+        "bing": {
+          "status": "asymmetric",
+          "answer": { "zh": "西欧依赖封建骑士采邑兵役；拜占庭依托军区兵（Theme）与瓦兰吉卫队。", "en": "Feudal knight levies in the West; Theme militias & Varangian Guard in Byzantium." },
+          "systemNote": { "zh": "算力高度分散在封建领主手里。", "en": "Military capacity federated across feudal vassals." }
+        },
+        "di": {
+          "status": "asymmetric",
+          "answer": { "zh": "神罗靠巡行王庭与主教诸侯维系，从未形成北宋式全国直管郡县。", "en": "HRE governed via itinerant kingship and prince-bishops—never centralized Song-style prefectures." },
+          "systemNote": { "zh": "永久分布式联邦，合不起来但局部试错不断。", "en": "Permanently decentralized federation—fragmented yet experimentally diverse." }
+        },
+        "ren": {
+          "status": "tension",
+          "answer": { "zh": "西欧识字精英集中在教会修道院，无全国标准化科举；拜占庭保留世俗官僚传统。", "en": "Literacy concentrated in monasteries in the West; secular bureaucracy endured in Constantinople." },
+          "systemNote": { "zh": "西欧人才管道被教会托管。", "en": "Western talent pipeline hosted by the Church." }
+        },
+        "chuan": {
+          "status": "tension",
+          "answer": { "zh": "神罗保留诸侯选举国王传统，血缘之外仍需贵族共识。", "en": "HRE blended dynastic bloodlines with princely election consensus." },
+          "systemNote": { "zh": "多节点投票选主，权力天然受限。", "en": "Multi-node consensus election capped royal absolutism." }
+        },
+        "wai": {
+          "status": "tension",
+          "answer": { "zh": "奥托击退马扎尔骑兵，维京人同步向大西洋扩张至冰岛、格陵兰与北美。", "en": "Otto halted Magyar raids while Vikings expanded across the North Atlantic to Vinland." },
+          "systemNote": { "zh": "草原东翼（契丹）与西翼（马扎尔）构成欧亚共同压力带。", "en": "Shared Eurasian steppe belt pressured both China and Central Europe." }
+        }
+      }
+    }
+  ]
+}
